@@ -1,0 +1,163 @@
+import { NextResponse } from 'next/server';
+
+export async function GET() {
+  try {
+    const apis = [
+      {
+        id: 'delta',
+        name: 'Delta Exchange',
+        purpose: 'BTCUSD trading, prices, positions',
+        usedBy: ['Hansal Bot', 'Trading Dashboard'],
+        status: 'active',
+        keyLocation: 'TOOLS.md',
+        rateLimit: 'Unlimited',
+        lastCall: '2 min ago',
+        callsToday: 1247,
+        avgResponseTime: 145,
+      },
+      {
+        id: 'dhan',
+        name: 'Dhan',
+        purpose: 'NIFTY options trading, market data',
+        usedBy: ['Hansal Bot (future)'],
+        status: 'active',
+        keyLocation: 'TOOLS.md',
+        rateLimit: '1000/day',
+        lastCall: 'Yesterday',
+        callsToday: 0,
+        avgResponseTime: 230,
+      },
+      {
+        id: 'yahoo',
+        name: 'Yahoo Finance',
+        purpose: 'NIFTY/BANKNIFTY spot prices',
+        usedBy: ['Trading Dashboard', 'Signal Engine'],
+        status: 'active',
+        keyLocation: 'Public API',
+        rateLimit: '~2000/hour',
+        lastCall: '30 sec ago',
+        callsToday: 892,
+        avgResponseTime: 89,
+      },
+      {
+        id: 'alpha-vantage',
+        name: 'Alpha Vantage',
+        purpose: 'US stocks, forex, crypto data',
+        usedBy: ['Trading Dashboard (backup)'],
+        status: 'active',
+        keyLocation: 'TOOLS.md',
+        rateLimit: '5/min, 500/day',
+        lastCall: '3 hours ago',
+        callsToday: 12,
+        avgResponseTime: 312,
+      },
+      {
+        id: 'groq',
+        name: 'Groq',
+        purpose: 'Whisper audio transcription',
+        usedBy: ['Voice Interface', 'Jarvis'],
+        status: 'active',
+        keyLocation: 'TOOLS.md',
+        rateLimit: '30/min',
+        lastCall: '2 days ago',
+        callsToday: 0,
+        avgResponseTime: 1250,
+      },
+      {
+        id: 'elevenlabs',
+        name: 'ElevenLabs',
+        purpose: 'Text-to-speech (TTS)',
+        usedBy: ['Voice Responses', 'Stories'],
+        status: 'configured',
+        keyLocation: 'Gateway Config',
+        rateLimit: '1000 chars/min',
+        lastCall: 'Never',
+        callsToday: 0,
+        avgResponseTime: 0,
+      },
+      {
+        id: 'instagram-basic',
+        name: 'Instagram Basic Display',
+        purpose: 'Post metrics, media list',
+        usedBy: ['Instagram Dashboard'],
+        status: 'pending',
+        keyLocation: 'Meta Dev Portal',
+        rateLimit: '200/hour',
+        lastCall: 'Never',
+        callsToday: 0,
+        avgResponseTime: 0,
+      },
+      {
+        id: 'meta-graph',
+        name: 'Meta Graph API',
+        purpose: 'Insights, engagement data',
+        usedBy: ['Instagram Dashboard'],
+        status: 'pending',
+        keyLocation: 'Meta Dev Portal',
+        rateLimit: '200/hour',
+        lastCall: 'Never',
+        callsToday: 0,
+        avgResponseTime: 0,
+      },
+      {
+        id: 'openclaw',
+        name: 'OpenClaw Gateway',
+        purpose: 'Agent management, sessions, cron',
+        usedBy: ['All Dashboards (internal)'],
+        status: 'active',
+        keyLocation: 'localhost:18789',
+        rateLimit: 'Unlimited',
+        lastCall: 'Just now',
+        callsToday: 5420,
+        avgResponseTime: 23,
+      },
+      {
+        id: 'pinokio',
+        name: 'Pinokio Flux API',
+        purpose: 'Image generation (Gradio)',
+        usedBy: ['Dashboard Assets', 'Memes'],
+        status: 'warning',
+        keyLocation: 'localhost:7860',
+        rateLimit: 'Unlimited (local GPU)',
+        lastCall: 'Yesterday',
+        callsToday: 0,
+        note: 'Requires manual Pinokio UI start',
+        avgResponseTime: 0,
+      },
+      {
+        id: 'ollama',
+        name: 'Ollama',
+        purpose: 'Local LLM (qwen3.5:cloud)',
+        usedBy: ['Chat', 'Analysis', 'Agents'],
+        status: 'active',
+        keyLocation: 'localhost:11434',
+        rateLimit: 'Unlimited (local)',
+        lastCall: 'Just now',
+        callsToday: 2847,
+        avgResponseTime: 890,
+      },
+    ];
+
+    // Calculate summary stats
+    const summary = {
+      total: apis.length,
+      active: apis.filter(a => a.status === 'active').length,
+      configured: apis.filter(a => a.status === 'configured').length,
+      pending: apis.filter(a => a.status === 'pending').length,
+      warning: apis.filter(a => a.status === 'warning').length,
+      totalCallsToday: apis.reduce((sum, api) => sum + api.callsToday, 0),
+    };
+
+    return NextResponse.json({
+      apis,
+      summary,
+      timestamp: new Date().toISOString(),
+    });
+  } catch (error) {
+    console.error('Error fetching API inventory:', error);
+    return NextResponse.json(
+      { error: 'Failed to fetch API inventory' },
+      { status: 500 }
+    );
+  }
+}
