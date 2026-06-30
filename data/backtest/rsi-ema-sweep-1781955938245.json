@@ -1,0 +1,113 @@
+{
+  "sweepId": "rsi-ema-sweep-1781955938245",
+  "sweepAt": "2026-06-20T11:45:38.245Z",
+  "instruments": {
+    "NIFTY-5m": {
+      "bars": 4281,
+      "source": "yahoo:^NSEI/5m/60d"
+    }
+  },
+  "strategy": "RSI(14) + EMA(9/21) crossover, 35% SL, REVERSAL exit on opposite signal",
+  "results": [
+    {
+      "tp": 0.1,
+      "trades": 181,
+      "wins": 93,
+      "losses": 88,
+      "winRate": "51.4%",
+      "totalPnl": "Rs -111896",
+      "pf": "0.38",
+      "sharpe": "0.00"
+    },
+    {
+      "tp": 0.15,
+      "trades": 169,
+      "wins": 81,
+      "losses": 88,
+      "winRate": "47.9%",
+      "totalPnl": "Rs -88586",
+      "pf": "0.49",
+      "sharpe": "0.00"
+    },
+    {
+      "tp": 0.2,
+      "trades": 155,
+      "wins": 71,
+      "losses": 84,
+      "winRate": "45.8%",
+      "totalPnl": "Rs -69480",
+      "pf": "0.57",
+      "sharpe": "0.00"
+    },
+    {
+      "tp": 0.25,
+      "trades": 153,
+      "wins": 66,
+      "losses": 87,
+      "winRate": "43.1%",
+      "totalPnl": "Rs -60586",
+      "pf": "0.63",
+      "sharpe": "0.00"
+    },
+    {
+      "tp": 0.3,
+      "trades": 144,
+      "wins": 56,
+      "losses": 88,
+      "winRate": "38.9%",
+      "totalPnl": "Rs -63095",
+      "pf": "0.61",
+      "sharpe": "0.00"
+    },
+    {
+      "tp": 0.4,
+      "trades": 137,
+      "wins": 49,
+      "losses": 88,
+      "winRate": "35.8%",
+      "totalPnl": "Rs -41072",
+      "pf": "0.74",
+      "sharpe": "0.00"
+    },
+    {
+      "tp": 0.5,
+      "trades": 135,
+      "wins": 47,
+      "losses": 88,
+      "winRate": "34.8%",
+      "totalPnl": "Rs -24931",
+      "pf": "0.84",
+      "sharpe": "0.00"
+    },
+    {
+      "tp": 0.6,
+      "trades": 134,
+      "wins": 47,
+      "losses": 87,
+      "winRate": "35.1%",
+      "totalPnl": "Rs -3562",
+      "pf": "0.98",
+      "sharpe": "0.00"
+    },
+    {
+      "tp": 0.8,
+      "trades": 129,
+      "wins": 45,
+      "losses": 84,
+      "winRate": "34.9%",
+      "totalPnl": "Rs 10915",
+      "pf": "1.07",
+      "sharpe": "0.00"
+    },
+    {
+      "tp": 1,
+      "trades": 125,
+      "wins": 45,
+      "losses": 80,
+      "winRate": "36.0%",
+      "totalPnl": "Rs 29815",
+      "pf": "1.20",
+      "sharpe": "0.00"
+    }
+  ]
+}

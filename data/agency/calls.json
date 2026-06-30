@@ -1,0 +1,68 @@
+[
+  {
+    "id": "call-001",
+    "title": "Discovery — Saffron Leaf Kitchen",
+    "type": "discovery",
+    "with": { "name": "Aditya Kulkarni", "company": "Saffron Leaf Kitchen" },
+    "scheduledAt": "2026-07-05T10:30:00+05:30",
+    "status": "scheduled",
+    "linkedLeadId": "lead-001"
+  },
+  {
+    "id": "call-002",
+    "title": "Demo — Smile Dental Studio dashboard",
+    "type": "demo",
+    "with": { "name": "Dr. Sneha Patil", "company": "Aarogya Dental Clinic" },
+    "scheduledAt": "2026-07-05T11:30:00+05:30",
+    "status": "scheduled",
+    "linkedLeadId": "lead-002"
+  },
+  {
+    "id": "call-003",
+    "title": "Pitch — Iron Core Fitness",
+    "type": "pitch",
+    "with": { "name": "Rohit Deshmukh", "company": "Iron Core Fitness" },
+    "scheduledAt": "2026-07-05T12:00:00+05:30",
+    "status": "scheduled",
+    "linkedLeadId": "lead-003"
+  },
+  {
+    "id": "call-004",
+    "title": "Close — UrbanNest retainer renewal",
+    "type": "close",
+    "with": { "name": "Priya Nair", "company": "NestVista Realty" },
+    "scheduledAt": "2026-07-05T12:45:00+05:30",
+    "status": "scheduled",
+    "linkedLeadId": "lead-004"
+  },
+  {
+    "id": "call-005",
+    "title": "Pitch — BrightMinds Tutorials",
+    "type": "pitch",
+    "with": { "name": "Faisal Shaikh", "company": "BrightMinds Tutorials" },
+    "scheduledAt": "2026-06-28T12:00:00+05:30",
+    "status": "done",
+    "outcome": "Qualified — wants T2, asked for proposal. Follow-up Mon.",
+    "linkedLeadId": "lead-005"
+  },
+  {
+    "id": "call-006",
+    "title": "Discovery — Pune Ortho Care",
+    "type": "discovery",
+    "with": { "name": "Karan Mehta", "company": "Pune Ortho Care" },
+    "scheduledAt": "2026-06-28T11:00:00+05:30",
+    "status": "done",
+    "outcome": "Two locations confirmed. T2 x2 proposal to send by Tue.",
+    "linkedLeadId": "lead-007"
+  },
+  {
+    "id": "call-007",
+    "title": "Pitch — MathMinds follow-up",
+    "type": "pitch",
+    "with": { "name": "Arjun Pillai", "company": "MathMinds Tutorials" },
+    "scheduledAt": "2026-06-21T11:30:00+05:30",
+    "status": "missed",
+    "outcome": "No response after 2 attempts. Mark churned.",
+    "linkedClientId": "client-005"
+  }
+]

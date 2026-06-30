@@ -1,0 +1,62 @@
+[
+  {
+    "id": "client-001",
+    "name": "Vikram Rao",
+    "company": "Spice Route Restaurant",
+    "contactEmail": "vikram@spiceroute.in",
+    "onboardedAt": "2026-06-10",
+    "status": "active",
+    "servicesTaken": ["T2", "GBP"],
+    "totalContractValue": 9000,
+    "accountOwner": "Ananya",
+    "health": "green"
+  },
+  {
+    "id": "client-002",
+    "name": "Dr. Anjali Deshpande",
+    "company": "Smile Dental Studio",
+    "contactEmail": "anjali@smiledental.in",
+    "onboardedAt": "2026-05-28",
+    "status": "active",
+    "servicesTaken": ["T3", "CARE"],
+    "totalContractValue": 16000,
+    "accountOwner": "Vivek",
+    "health": "green"
+  },
+  {
+    "id": "client-003",
+    "name": "Sahil Khan",
+    "company": "Peak Performance Gym",
+    "contactEmail": "sahil@peakperf.in",
+    "onboardedAt": "2026-06-15",
+    "status": "onboarded",
+    "servicesTaken": ["T1"],
+    "totalContractValue": 2500,
+    "accountOwner": "Ananya",
+    "health": "amber"
+  },
+  {
+    "id": "client-004",
+    "name": "Nisha Sharma",
+    "company": "UrbanNest Properties",
+    "contactEmail": "nisha@urbannest.in",
+    "onboardedAt": "2026-04-20",
+    "status": "active",
+    "servicesTaken": ["T3", "CARE", "GBP"],
+    "totalContractValue": 18500,
+    "accountOwner": "Vivek",
+    "health": "green"
+  },
+  {
+    "id": "client-005",
+    "name": "Arjun Pillai",
+    "company": "MathMinds Tutorials",
+    "contactEmail": "arjun@mathminds.in",
+    "onboardedAt": "2026-03-05",
+    "status": "churned",
+    "servicesTaken": ["T2"],
+    "totalContractValue": 6500,
+    "accountOwner": "Ananya",
+    "health": "red"
+  }
+]

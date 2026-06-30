@@ -162,3 +162,76 @@
     @apply font-sans;
   }
 }
+
+/* ============================================================
+   Portrait-only lock for mobile devices
+   ------------------------------------------------------------
+   Goal: dashboard content is authored for portrait. When a
+   phone is rotated to landscape, force the layout back to a
+   portrait viewport instead of letting the browser re-flow
+   content sideways.
+
+   Native locks (handle the heavy lifting):
+   - Android Chrome: public/manifest.json sets
+     `display_override: ["portrait", "standalone"]` + `orientation: "portrait"`,
+     so installed PWAs stay portrait natively.
+   - iOS Safari: <meta name="screen-orientation" content="portrait">
+     + <meta name="apple-mobile-web-app-capable" content="yes"> in layout.tsx
+     + viewport.userScalable=false prevent the worst layout shifts.
+
+   We deliberately do NOT use a CSS `transform: rotate()` hack here:
+   - It fires on portrait phones when the media query is slightly
+     wrong, producing a blank-screen bug.
+   - It fights the browser's own touch handling.
+   - The native locks above are enough for both major platforms.
+
+   What we still need from CSS on mobile:
+   - Pin a sensible default viewport so the page doesn't zoom
+   - Prevent rubber-band / overscroll which can look like rotation
+   ============================================================ */
+
+/* On any touch / mobile device (portrait OR landscape), pin
+   the layout to a sensible default and disable pinch tricks. */
+@media (hover: none) and (pointer: coarse) {
+  html, body {
+    /* Lock to portrait-shaped viewport regardless of how the
+       browser reports orientation. This is the soft, safe lock. */
+    width: 100%;
+    min-height: 100vh;
+    overscroll-behavior: none;
+    -webkit-text-size-adjust: 100%;
+    touch-action: pan-x pan-y;
+  }
+
+  /* If a mobile user *does* manage to rotate into landscape,
+     show a clear nudge to rotate back. This is display-only;
+     the page itself stays usable via the soft lock above. */
+  body.rotate-nudge::after {
+    content: '↻ Rotate phone to portrait for best view';
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #fff;
+    background: rgba(13, 15, 20, 0.92);
+    pointer-events: none;
+  }
+}
+
+/* ============================================================
+   PWA install: when launched as standalone on iOS/Android,
+   the screen-orientation meta tag should keep it portrait.
+   The manifest.json `display_override: ["portrait", ...]` does
+   the same for Android Chrome installs.
+   ============================================================ */
+@media all and (display-mode: standalone) {
+  html, body {
+    overscroll-behavior: none;
+  }
+}

@@ -1,0 +1,1 @@
+{"status":"ok","timestamp":"2026-06-20T04:23:23.435Z","services":{"gateway":{"status":"operational","port":18789},"ollama":{"status":"operational","port":11434},"flux":{"status":"down","port":7860}},"uptime":56.455616}

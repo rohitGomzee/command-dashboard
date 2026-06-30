@@ -1,0 +1,1673 @@
+{
+  "sweepId": "sweep-1781930675154",
+  "sweepAt": "2026-06-20T04:44:35.154Z",
+  "instruments": {
+    "NIFTY-5m": {
+      "bars": 4281,
+      "source": "yahoo:^NSEI/5m/60d"
+    },
+    "BANKNIFTY-5m": {
+      "bars": 4281,
+      "source": "yahoo:^NSEBANK/5m/60d"
+    },
+    "BTCUSD-1d": {
+      "bars": 729,
+      "source": "yahoo:BTC-USD/1d/2y"
+    }
+  },
+  "results": [
+    {
+      "variant": "v3-rr-1to3",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.0105,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 23470.18719297945,
+        "winRate": 0.39097744360902253,
+        "numTrades": 133,
+        "profitFactor": 1.564768870703155,
+        "maxDrawdown": 8131.042090897041,
+        "sharpe": 5.749272756344575,
+        "finalEquity": 38470.18719297946
+      }
+    },
+    {
+      "variant": "v0-baseline",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 20247.36187486609,
+        "winRate": 0.42948717948717946,
+        "numTrades": 156,
+        "profitFactor": 1.511382321421144,
+        "maxDrawdown": 5293.775571212642,
+        "sharpe": 5.491866527100312,
+        "finalEquity": 35247.361874866096
+      }
+    },
+    {
+      "variant": "v2-lookback-24",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 24,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 19832.238378204805,
+        "winRate": 0.4330708661417323,
+        "numTrades": 127,
+        "profitFactor": 1.5865441174278785,
+        "maxDrawdown": 5453.581964933524,
+        "sharpe": 5.728862310460505,
+        "finalEquity": 34832.23837820483
+      }
+    },
+    {
+      "variant": "v5-macd",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "macd",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 17384.642056510165,
+        "winRate": 0.43333333333333335,
+        "numTrades": 120,
+        "profitFactor": 1.582800509046297,
+        "maxDrawdown": 5271.862889850603,
+        "sharpe": 5.068282644184454,
+        "finalEquity": 32358.342812907133
+      }
+    },
+    {
+      "variant": "v4-ema200",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "ema200",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 7552.878795564509,
+        "winRate": 0.3925233644859813,
+        "numTrades": 107,
+        "profitFactor": 1.3153845097302244,
+        "maxDrawdown": 3226.9924900707956,
+        "sharpe": 3.1773396397176947,
+        "finalEquity": 22552.87879556451
+      }
+    },
+    {
+      "variant": "v1-rsi-60",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 7521.2194226000465,
+        "winRate": 0.39655172413793105,
+        "numTrades": 116,
+        "profitFactor": 1.291799211526627,
+        "maxDrawdown": 4619.68760700549,
+        "sharpe": 3.317465942287464,
+        "finalEquity": 22473.537500026094
+      }
+    },
+    {
+      "variant": "v6-cooldown-12",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 7514.457835857615,
+        "winRate": 0.411214953271028,
+        "numTrades": 107,
+        "profitFactor": 1.3504427013759066,
+        "maxDrawdown": 3361.695965416413,
+        "sharpe": 3.3561794313718987,
+        "finalEquity": 22514.45783585761
+      }
+    },
+    {
+      "variant": "v16-rr-cost",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.0105,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 7270.898056552095,
+        "winRate": 0.37593984962406013,
+        "numTrades": 133,
+        "profitFactor": 1.1896159253814205,
+        "maxDrawdown": 6885.124196636156,
+        "sharpe": 2.6074263963830213,
+        "finalEquity": 22270.89805655208
+      }
+    },
+    {
+      "variant": "v5-macd",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "macd",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 7194.326531740592,
+        "winRate": 0.38596491228070173,
+        "numTrades": 114,
+        "profitFactor": 1.2731190275005377,
+        "maxDrawdown": 4834.801945320323,
+        "sharpe": 3.1729180591214967,
+        "finalEquity": 22226.818023286913
+      }
+    },
+    {
+      "variant": "v1-rsi-60",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 7068.462065972606,
+        "winRate": 0.3722627737226277,
+        "numTrades": 137,
+        "profitFactor": 1.2257265271288076,
+        "maxDrawdown": 5409.021156366074,
+        "sharpe": 2.7594208489376575,
+        "finalEquity": 22050.54048886194
+      }
+    },
+    {
+      "variant": "v3-rr-1to3",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.0105,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 5687.835687034747,
+        "winRate": 0.3492063492063492,
+        "numTrades": 126,
+        "profitFactor": 1.2008218171204426,
+        "maxDrawdown": 6104.4606982568,
+        "sharpe": 2.513222002019752,
+        "finalEquity": 20644.035404246242
+      }
+    },
+    {
+      "variant": "v2-lookback-24",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 24,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 4487.792197395163,
+        "winRate": 0.3826086956521739,
+        "numTrades": 115,
+        "profitFactor": 1.1947835787153762,
+        "maxDrawdown": 3899.2720032425823,
+        "sharpe": 2.24187161633302,
+        "finalEquity": 19516.321444927515
+      }
+    },
+    {
+      "variant": "v6-cooldown-12",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 3821.6621020452462,
+        "winRate": 0.37,
+        "numTrades": 100,
+        "profitFactor": 1.2232413593444778,
+        "maxDrawdown": 3869.971978856549,
+        "sharpe": 2.2278483491778105,
+        "finalEquity": 18821.66210204524
+      }
+    },
+    {
+      "variant": "v0-baseline",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 3052.246968217864,
+        "winRate": 0.35251798561151076,
+        "numTrades": 139,
+        "profitFactor": 1.1132146823818332,
+        "maxDrawdown": 5505.506607750172,
+        "sharpe": 1.650605946188778,
+        "finalEquity": 18014.02675349181
+      }
+    },
+    {
+      "variant": "v15-baseline-cost",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 2280.1206161686196,
+        "winRate": 0.4230769230769231,
+        "numTrades": 156,
+        "profitFactor": 1.0668962431347104,
+        "maxDrawdown": 5412.813477015166,
+        "sharpe": 1.2111310816193819,
+        "finalEquity": 17280.120616168595
+      }
+    },
+    {
+      "variant": "v18-rsi60-cool24-cost",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 1964.8202429737935,
+        "winRate": 0.42105263157894735,
+        "numTrades": 76,
+        "profitFactor": 1.1050993466439276,
+        "maxDrawdown": 6070.99939458126,
+        "sharpe": 1.2574575337004659,
+        "finalEquity": 16964.82024297381
+      }
+    },
+    {
+      "variant": "v8-premium",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.005,
+        "takeProfitPct": 0.015,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "adx",
+        "adxMin": 25
+      },
+      "metrics": {
+        "totalPnL": 1879.4564447419589,
+        "winRate": 0.35714285714285715,
+        "numTrades": 42,
+        "profitFactor": 1.2332461782724309,
+        "maxDrawdown": 2071.4170298891986,
+        "sharpe": 1.3225673869846735,
+        "finalEquity": 16879.456444741965
+      }
+    },
+    {
+      "variant": "v4-ema200",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "ema200",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 828.2537274452802,
+        "winRate": 0.336734693877551,
+        "numTrades": 98,
+        "profitFactor": 1.043785087609299,
+        "maxDrawdown": 3218.0724046595496,
+        "sharpe": 0.6817657599942467,
+        "finalEquity": 15794.74215089382
+      }
+    },
+    {
+      "variant": "v12-rsi-60-cool24-rr",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.004,
+        "takeProfitPct": 0.012,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": 34.41479191230596,
+        "winRate": 0.3283582089552239,
+        "numTrades": 67,
+        "profitFactor": 1.0020057308167292,
+        "maxDrawdown": 8092.12605264239,
+        "sharpe": 0.28980377623394865,
+        "finalEquity": 15034.414791912304
+      }
+    },
+    {
+      "variant": "v13-rsi65-macd-cool12",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "macd",
+        "rsiPeriod": 14,
+        "rsiThreshold": 65,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -337.95232199406723,
+        "winRate": 0.3763440860215054,
+        "numTrades": 93,
+        "profitFactor": 0.9843395575802795,
+        "maxDrawdown": 8591.618073094913,
+        "sharpe": 0.11905247412890382,
+        "finalEquity": 14662.047678005933
+      }
+    },
+    {
+      "variant": "v8-premium",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.005,
+        "takeProfitPct": 0.015,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "adx",
+        "adxMin": 25
+      },
+      "metrics": {
+        "totalPnL": -604.5504166244984,
+        "winRate": 0.25,
+        "numTrades": 12,
+        "profitFactor": 0.7939763173265589,
+        "maxDrawdown": 2261.1734117341584,
+        "sharpe": -1.353800821408671,
+        "finalEquity": 14395.449583375503
+      }
+    },
+    {
+      "variant": "v7-quality-only",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.0105,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "ema200",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -861.7749484806135,
+        "winRate": 0.3013698630136986,
+        "numTrades": 73,
+        "profitFactor": 0.9550262909558493,
+        "maxDrawdown": 4678.0955012998675,
+        "sharpe": -0.10919238856197848,
+        "finalEquity": 14138.22505151939
+      }
+    },
+    {
+      "variant": "v10-rsi-60-cool6",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 6,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -883.9770198559604,
+        "winRate": 0.3853211009174312,
+        "numTrades": 109,
+        "profitFactor": 0.9648854453937751,
+        "maxDrawdown": 6790.944715245232,
+        "sharpe": -0.09304981553466551,
+        "finalEquity": 14116.022980144047
+      }
+    },
+    {
+      "variant": "v12-rsi-60-cool24-rr",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.004,
+        "takeProfitPct": 0.012,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -1633.5187923039616,
+        "winRate": 0.35,
+        "numTrades": 60,
+        "profitFactor": 0.8775322859152082,
+        "maxDrawdown": 4377.417879504765,
+        "sharpe": -0.7520037032828539,
+        "finalEquity": 13366.481207696035
+      }
+    },
+    {
+      "variant": "v9-rsi-60-cost",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -2749.687811196907,
+        "winRate": 0.3722627737226277,
+        "numTrades": 137,
+        "profitFactor": 0.9015793492309494,
+        "maxDrawdown": 7368.48970058745,
+        "sharpe": -0.8906673599718882,
+        "finalEquity": 12240.36383291563
+      }
+    },
+    {
+      "variant": "v11-rsi-60-cool12",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -2774.5767185457794,
+        "winRate": 0.35051546391752575,
+        "numTrades": 97,
+        "profitFactor": 0.8687434458430903,
+        "maxDrawdown": 7601.1547811802175,
+        "sharpe": -1.2867010981376494,
+        "finalEquity": 12225.423281454217
+      }
+    },
+    {
+      "variant": "v17-rsi60-cool12-cost",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -2774.5767185457794,
+        "winRate": 0.35051546391752575,
+        "numTrades": 97,
+        "profitFactor": 0.8687434458430903,
+        "maxDrawdown": 7601.1547811802175,
+        "sharpe": -1.2867010981376494,
+        "finalEquity": 12225.423281454217
+      }
+    },
+    {
+      "variant": "v14-ema200-rsi60-cool24",
+      "instrument": "BANKNIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "ema200",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -2898.827990971514,
+        "winRate": 0.35384615384615387,
+        "numTrades": 65,
+        "profitFactor": 0.809034559045711,
+        "maxDrawdown": 6118.161508988125,
+        "sharpe": -1.7926350309273598,
+        "finalEquity": 12101.172009028489
+      }
+    },
+    {
+      "variant": "v14-ema200-rsi60-cool24",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "ema200",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -2943.1194501992245,
+        "winRate": 0.08333333333333333,
+        "numTrades": 12,
+        "profitFactor": 0.15334943648441632,
+        "maxDrawdown": 2943.119450199227,
+        "sharpe": -12.993631521171118,
+        "finalEquity": 12056.880549800773
+      }
+    },
+    {
+      "variant": "v13-rsi65-macd-cool12",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "macd",
+        "rsiPeriod": 14,
+        "rsiThreshold": 65,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -3547.5911351509703,
+        "winRate": 0.25,
+        "numTrades": 32,
+        "profitFactor": 0.5298152526741295,
+        "maxDrawdown": 5252.386173414043,
+        "sharpe": -8.549788738849616,
+        "finalEquity": 11452.408864849027
+      }
+    },
+    {
+      "variant": "v18-rsi60-cool24-cost",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -3977.6455649938766,
+        "winRate": 0.38571428571428573,
+        "numTrades": 70,
+        "profitFactor": 0.7308415934789941,
+        "maxDrawdown": 5002.228690731348,
+        "sharpe": -2.658218308590547,
+        "finalEquity": 11022.354435006122
+      }
+    },
+    {
+      "variant": "v12-rsi-60-cool24-rr",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.004,
+        "takeProfitPct": 0.012,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -3980.630340609787,
+        "winRate": 0.1,
+        "numTrades": 20,
+        "profitFactor": 0.2778818182114704,
+        "maxDrawdown": 3980.6303406097904,
+        "sharpe": -12.1303953047015,
+        "finalEquity": 11019.36965939021
+      }
+    },
+    {
+      "variant": "v7-quality-only",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.0105,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "ema200",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -4096.065160242698,
+        "winRate": 0.058823529411764705,
+        "numTrades": 17,
+        "profitFactor": 0.14424411698640083,
+        "maxDrawdown": 4096.065160242695,
+        "sharpe": -14.791514187539862,
+        "finalEquity": 10903.934839757305
+      }
+    },
+    {
+      "variant": "v18-rsi60-cool24-cost",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -4473.15244613702,
+        "winRate": 0.1,
+        "numTrades": 20,
+        "profitFactor": 0.17947482286469732,
+        "maxDrawdown": 4473.152446137023,
+        "sharpe": -15.874870974440205,
+        "finalEquity": 10526.847553862977
+      }
+    },
+    {
+      "variant": "v8-premium",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.005,
+        "takeProfitPct": 0.015,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "adx",
+        "adxMin": 25
+      },
+      "metrics": {
+        "totalPnL": -4988.893029494167,
+        "winRate": 0.23255813953488372,
+        "numTrades": 43,
+        "profitFactor": 0.4805432502086222,
+        "maxDrawdown": 6415.331734318777,
+        "sharpe": -4.352973860348195,
+        "finalEquity": 10011.106970505833
+      }
+    },
+    {
+      "variant": "v6-cooldown-12",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -5244.12331826216,
+        "winRate": 0.1388888888888889,
+        "numTrades": 36,
+        "profitFactor": 0.29530733186067715,
+        "maxDrawdown": 5796.064898432936,
+        "sharpe": -15.072805566942291,
+        "finalEquity": 9755.876681737835
+      }
+    },
+    {
+      "variant": "v14-ema200-rsi60-cool24",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 24,
+        "trendFilter": "ema200",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -5369.324176606723,
+        "winRate": 0.36065573770491804,
+        "numTrades": 61,
+        "profitFactor": 0.6168672615420852,
+        "maxDrawdown": 6444.129396432067,
+        "sharpe": -3.8783980667514752,
+        "finalEquity": 9630.675823393272
+      }
+    },
+    {
+      "variant": "v4-ema200",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "ema200",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -5450.5607907282465,
+        "winRate": 0.15,
+        "numTrades": 40,
+        "profitFactor": 0.3414317950066272,
+        "maxDrawdown": 5450.560790728245,
+        "sharpe": -14.803941510143435,
+        "finalEquity": 9549.439209271755
+      }
+    },
+    {
+      "variant": "v7-quality-only",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.0105,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "ema200",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -5693.091495413252,
+        "winRate": 0.25,
+        "numTrades": 60,
+        "profitFactor": 0.633480694249912,
+        "maxDrawdown": 8791.82120848915,
+        "sharpe": -3.314887490486957,
+        "finalEquity": 9238.120610770693
+      }
+    },
+    {
+      "variant": "v2-lookback-24",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 24,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -6044.031291386321,
+        "winRate": 0.17307692307692307,
+        "numTrades": 52,
+        "profitFactor": 0.39667190079110043,
+        "maxDrawdown": 6202.330116340401,
+        "sharpe": -14.410013745360395,
+        "finalEquity": 8955.968708613671
+      }
+    },
+    {
+      "variant": "v11-rsi-60-cool12",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -6120.777122335417,
+        "winRate": 0.125,
+        "numTrades": 32,
+        "profitFactor": 0.2148628175571587,
+        "maxDrawdown": 6210.338620815735,
+        "sharpe": -18.293361488693183,
+        "finalEquity": 8879.222877664593
+      }
+    },
+    {
+      "variant": "v17-rsi60-cool12-cost",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -6120.777122335417,
+        "winRate": 0.125,
+        "numTrades": 32,
+        "profitFactor": 0.2148628175571587,
+        "maxDrawdown": 6210.338620815735,
+        "sharpe": -18.293361488693183,
+        "finalEquity": 8879.222877664593
+      }
+    },
+    {
+      "variant": "v10-rsi-60-cool6",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 6,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -6488.415967077912,
+        "winRate": 0.37,
+        "numTrades": 100,
+        "profitFactor": 0.6873382173391728,
+        "maxDrawdown": 7252.520611928834,
+        "sharpe": -3.969923824507463,
+        "finalEquity": 8511.584032922086
+      }
+    },
+    {
+      "variant": "v11-rsi-60-cool12",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -6724.026015563106,
+        "winRate": 0.3333333333333333,
+        "numTrades": 84,
+        "profitFactor": 0.6002802041095147,
+        "maxDrawdown": 7003.351518155474,
+        "sharpe": -4.504379464556958,
+        "finalEquity": 8258.452093488404
+      }
+    },
+    {
+      "variant": "v17-rsi60-cool12-cost",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -6724.026015563106,
+        "winRate": 0.3333333333333333,
+        "numTrades": 84,
+        "profitFactor": 0.6002802041095147,
+        "maxDrawdown": 7003.351518155474,
+        "sharpe": -4.504379464556958,
+        "finalEquity": 8258.452093488404
+      }
+    },
+    {
+      "variant": "v3-rr-1to3",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.0105,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -6735.538156572707,
+        "winRate": 0.1625,
+        "numTrades": 80,
+        "profitFactor": 0.5660631816420698,
+        "maxDrawdown": 7025.590281342944,
+        "sharpe": -10.548458407213605,
+        "finalEquity": 8264.461843427296
+      }
+    },
+    {
+      "variant": "v5-macd",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "macd",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -6933.234763703015,
+        "winRate": 0.18181818181818182,
+        "numTrades": 66,
+        "profitFactor": 0.45105810345732156,
+        "maxDrawdown": 6933.234763703024,
+        "sharpe": -15.227700829956731,
+        "finalEquity": 8066.765236296976
+      }
+    },
+    {
+      "variant": "v10-rsi-60-cool6",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 6,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -7443.767483150904,
+        "winRate": 0.13953488372093023,
+        "numTrades": 43,
+        "profitFactor": 0.22150145781382943,
+        "maxDrawdown": 7755.818555985557,
+        "sharpe": -20.356461453081362,
+        "finalEquity": 7556.2325168490925
+      }
+    },
+    {
+      "variant": "v13-rsi65-macd-cool12",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "macd",
+        "rsiPeriod": 14,
+        "rsiThreshold": 65,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 12,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -7715.399300645539,
+        "winRate": 0.3218390804597701,
+        "numTrades": 87,
+        "profitFactor": 0.5627281898689204,
+        "maxDrawdown": 8793.329430883627,
+        "sharpe": -5.551484866301009,
+        "finalEquity": 7230.7597983557525
+      }
+    },
+    {
+      "variant": "v9-rsi-60-cost",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -7730.613393939975,
+        "winRate": 0.35344827586206895,
+        "numTrades": 116,
+        "profitFactor": 0.6639063970231931,
+        "maxDrawdown": 8789.425430761428,
+        "sharpe": -4.706074106619699,
+        "finalEquity": 7253.995861766556
+      }
+    },
+    {
+      "variant": "v1-rsi-60",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -7972.101577105288,
+        "winRate": 0.140625,
+        "numTrades": 64,
+        "profitFactor": 0.30346692208777637,
+        "maxDrawdown": 8096.321312394315,
+        "sharpe": -19.97011438729454,
+        "finalEquity": 7027.898422894712
+      }
+    },
+    {
+      "variant": "v0-baseline",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 0,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -8548.336001357864,
+        "winRate": 0.1625,
+        "numTrades": 80,
+        "profitFactor": 0.3828631093774921,
+        "maxDrawdown": 8548.336001357862,
+        "sharpe": -19.338844041600684,
+        "finalEquity": 6451.663998642138
+      }
+    },
+    {
+      "variant": "v16-rr-cost",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.0105,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -8908.775293378558,
+        "winRate": 0.30158730158730157,
+        "numTrades": 126,
+        "profitFactor": 0.6514283685396453,
+        "maxDrawdown": 11249.58789419193,
+        "sharpe": -5.268732324186074,
+        "finalEquity": 6078.328366534717
+      }
+    },
+    {
+      "variant": "v16-rr-cost",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.0105,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -9150.731804874742,
+        "winRate": 0.1625,
+        "numTrades": 80,
+        "profitFactor": 0.44319664806863873,
+        "maxDrawdown": 9150.731804874738,
+        "sharpe": -16.386978965511442,
+        "finalEquity": 5849.268195125262
+      }
+    },
+    {
+      "variant": "v9-rsi-60-cost",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 60,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -9847.835278344473,
+        "winRate": 0.140625,
+        "numTrades": 64,
+        "profitFactor": 0.21631305498084555,
+        "maxDrawdown": 9847.835278344475,
+        "sharpe": -25.650183319463704,
+        "finalEquity": 5152.164721655526
+      }
+    },
+    {
+      "variant": "v15-baseline-cost",
+      "instrument": "NIFTY-5m",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -10264.262138091772,
+        "winRate": 0.302158273381295,
+        "numTrades": 139,
+        "profitFactor": 0.5536211379668661,
+        "maxDrawdown": 11878.946896983813,
+        "sharpe": -7.284052287942411,
+        "finalEquity": 4725.711358377282
+      }
+    },
+    {
+      "variant": "v15-baseline-cost",
+      "instrument": "BTCUSD-1d",
+      "params": {
+        "lookback": 12,
+        "momentumType": "rsi",
+        "rsiPeriod": 14,
+        "rsiThreshold": 55,
+        "smaSlopePeriod": 10,
+        "smaSlopeMin": 0.05,
+        "stopLossPct": 0.0035,
+        "takeProfitPct": 0.007,
+        "capital": 15000,
+        "riskPct": 0.02,
+        "costPerTrade": 20,
+        "minBarsBetween": 0,
+        "trendFilter": "none",
+        "adxMin": 20
+      },
+      "metrics": {
+        "totalPnL": -10721.651936306413,
+        "winRate": 0.1625,
+        "numTrades": 80,
+        "profitFactor": 0.27990526102682234,
+        "maxDrawdown": 10721.651936306413,
+        "sharpe": -26.35847098643971,
+        "finalEquity": 4278.348063693587
+      }
+    }
+  ]
+}

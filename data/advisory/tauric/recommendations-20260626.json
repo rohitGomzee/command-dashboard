@@ -1,0 +1,243 @@
+{
+  "runAt": "2026-06-26T12:46:25",
+  "date": "2026-06-26",
+  "model": "gemma4:31b-cloud",
+  "universeScreened": 80,
+  "candidatesDeepDived": 8,
+  "picks": [
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "region": "US",
+      "rating": "Overweight",
+      "direction": "BULLISH",
+      "confidence": 0.65,
+      "watch": false,
+      "screen_score": 0.8672,
+      "last_price": 1213.56,
+      "entry": 1213.56,
+      "stop_loss": 1130.0,
+      "target": 1450.0,
+      "timeframe": "medium (6-8 weeks)",
+      "timeframe_bucket": "medium",
+      "factors": [
+        "HBM structural demand decoupling from commodity cycle",
+        "1,400% profit growth and 346% revenue jump",
+        "RSI 64.54 suggesting further upside runway",
+        "Institutional accumulation supporting parabolic trend",
+        "HBM as a critical bottleneck for AI scaling"
+      ],
+      "analysts": [
+        "market",
+        "news"
+      ],
+      "model": "gemma4:31b-cloud",
+      "latencyMs": 149240,
+      "audit_path": "C:\\Users\\Rohit\\.openclaw\\workspace\\unified-dashboard\\data\\advisory\\tauric\\MU-2026-06-26.json",
+      "reports": {
+        "market": "FINAL TRANSACTION PROPOSAL: **BUY**\n\n### Executive Analysis for Micron Technology, Inc. (MU)\n**Analysis Date:** 2026-06-26 | **Latest Data:** 2026-06-25\n\n#### 1. Trend Analysis: Extreme Bullish Momentum\nMicron (MU) is currently in a powerful structural uptrend across all timeframes. \n- **Long-Term Trend:** The stock is trading significantly above its **200-day SMA (420.72)**, confirming a massive...",
+        "news": "# Market Analysis Report: Micron Technology, Inc. (`MU`)\n**Date:** 2026-06-26\n\n## Executive Summary\nMicron Technology (`MU`) has experienced a historic surge following a \"blowout\" Q3 fiscal 2026 earnings report, characterized by a staggering 1,400% increase in profit and a 346% jump in revenue. The primary catalyst is the critical role of high-bandwidth memory (HBM) in AI infrastructure, where...",
+        "fundamentals": null,
+        "social": null,
+        "bull": "Bull Analyst: Listen, I understand the instinct to be cautious when a stock hits all-time highs, but focusing on \"short-term volatility\" or \"profit-taking\" is missing the forest for the trees. We aren't talking about a speculative bubble here; we are talking about a fundamental structural shift in the semiconductor industry.\n\nLet's get real about why **`MU`** is a screaming BUY right now.\n\n### 1....",
+        "bear": "Bear Analyst: Listen, the enthusiasm for `MU` is palpable, but let\u2019s step back from the euphoria and look at the reality of the semiconductor industry. The Bull Analyst is calling this a \"paradigm shift,\" but in my experience, when someone tells you the traditional rules of a commodity cycle no longer apply, that is exactly when you should be looking for the exit.\n\nLet\u2019s dismantle this \"ironclad\"...",
+        "trader_plan": "**Action**: Buy\n\n**Reasoning**: The strategic demand for High-Bandwidth Memory (HBM) in AI infrastructure has decoupled MU from traditional commodity cycles, providing a strategic moat and strong pricing power. While the stock shows parabolic price action, the RSI (64.54) suggests room for further growth and massive institutional accumulation supports the trend. Following the investment plan, a...",
+        "pm_decision": "**Rating**: Overweight\n\n**Executive Summary**: Initiate a base position at the current close with a scaled-in approach, adding on pullbacks to the 10-day EMA. The strategy capitalizes on HBM structural demand while mitigating parabolic risk through a tight stop and disciplined sizing. Horizon is medium-term to capture the AI acceleration phase.\n\n**Investment Thesis**: Micron (MU) has transitioned from a cyclical memory commodity play to a strategic AI infrastructure provider due to the critical..."
+      }
+    },
+    {
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "region": "US",
+      "rating": "Overweight",
+      "direction": "BULLISH",
+      "confidence": 0.65,
+      "watch": false,
+      "screen_score": 0.7093,
+      "last_price": 532.57,
+      "entry": 510.0,
+      "stop_loss": 475.0,
+      "target": 670.0,
+      "timeframe": "medium (6-8 weeks)",
+      "timeframe_bucket": "medium",
+      "factors": [
+        "MI450 pipeline and MEXT memory bandwidth solutions",
+        "Hyperscaler demand for Nvidia alternatives",
+        "97x forward P/E creating valuation sensitivity",
+        "Bollinger Middle Band support at $510",
+        "Custom silicon competition from Broadcom/In-house TPUs"
+      ],
+      "analysts": [
+        "market",
+        "news"
+      ],
+      "model": "gemma4:31b-cloud",
+      "latencyMs": 155158,
+      "audit_path": "C:\\Users\\Rohit\\.openclaw\\workspace\\unified-dashboard\\data\\advisory\\tauric\\AMD-2026-06-26.json",
+      "reports": {
+        "market": "# Technical Analysis Report: AMD (Advanced Micro Devices, Inc.)\n**Analysis Date:** 2026-06-26\n**Current Market Status:** Bullish Trend with Short-Term Momentum Cooling\n\n## Executive Summary\nAMD is currently in a strong, long-term bullish regime, characterized by a massive ascent from the $140-$160 range in mid-2025 to current levels above $530. While the primary trend remains emphatically upward,...",
+        "news": "This report provides a comprehensive analysis of **Advanced Micro Devices, Inc. (AMD)** as of June 26, 2026, integrating recent news, competitor movements, and market-implied probabilities.\n\n### **Executive Summary**\n`AMD` continues to aggressively position itself as the primary challenger to Nvidia's AI dominance. The company's recent strategic acquisition of **MEXT** indicates a focused effort...",
+        "fundamentals": null,
+        "social": null,
+        "bull": "Bull Analyst: Listen, I hear the caution, but let\u2019s stop looking at `AMD` through a rearview mirror. If you're focusing on the current revenue gap between `AMD` and Nvidia, you're missing the forest for the trees. We aren't investing in where `AMD` was yesterday; we are investing in the architectural pivot they are making *right now*.\n\nLet's break down why the bull case isn't just strong\u2014it's the...",
+        "bear": "Bear Analyst: Let\u2019s get real here. Calling this a \"healthy reset\" is a convenient way to dress up a classic momentum collapse. My colleague is asking you to ignore the laws of gravity and the fundamentals of valuation in favor of a \"growth story\" that is already priced to absolute perfection.\n\nIf you are buying `AMD` at $532, you aren't investing in a company; you're betting on a miracle. Here is...",
+        "trader_plan": "**Action**: Buy\n\n**Reasoning**: The long-term bullish outlook is driven by the MI450 pipeline and the systemic demand for Nvidia alternatives, outweighing the risk of custom silicon. Following the investment plan's scaled-entry approach, we target the $510 range to avoid chasing the parabolic peak and mitigate valuation risks.\n\n**Entry Price**: 510.0\n\n**Stop Loss**: 433.0\n\n**Position Sizing**:...",
+        "pm_decision": "**Rating**: Overweight\n\n**Executive Summary**: Initiate an Overweight position with a scaled entry at $510, targeting $670. The strategy balances aggressive AI growth potential with a tight, risk-defined stop-loss to mitigate high P/E volatility. Maintain a moderate position size over a medium-term horizon.\n\n**Investment Thesis**: The investment thesis is driven by AMD's role as the primary systemic alternative to Nvidia's AI monopoly, specifically through the MI450 pipeline and the MEXT..."
+      }
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "name": "BAJAJ FINANCE LIMITED",
+      "region": "IN",
+      "rating": "Buy",
+      "direction": "BULLISH",
+      "confidence": 0.8,
+      "watch": false,
+      "screen_score": 0.5978,
+      "last_price": 990.95,
+      "entry": 1000.0,
+      "stop_loss": 945.0,
+      "target": 1100.0,
+      "timeframe": "medium (6-8 weeks)",
+      "timeframe_bucket": "medium",
+      "factors": [
+        "Reclamation of 200-day SMA (966.66)",
+        "Strong MACD momentum at 16.37",
+        "Institutional accumulation signal",
+        "RSI near 70 indicating strong trend strength",
+        "Price discovery phase above 1000 level"
+      ],
+      "analysts": [
+        "market",
+        "news"
+      ],
+      "model": "gemma4:31b-cloud",
+      "latencyMs": 149554,
+      "audit_path": "C:\\Users\\Rohit\\.openclaw\\workspace\\unified-dashboard\\data\\advisory\\tauric\\BAJFINANCE.NS-2026-06-26.json",
+      "reports": {
+        "market": "The analysis for **BAJFINANCE.NS** as of June 26, 2026, reveals a stock in a strong short-to-medium-term recovery phase, attempting to reclaim its long-term trend. After a period of significant weakness in early June, the stock has surged back, crossing key moving averages and showing strong bullish momentum.\n\n### Trend Analysis & Momentum\n**1. Short-Term Bullish Surge:**\nThe stock is currently...",
+        "news": "The following report outlines the current macroeconomic environment and its potential impact on **BAJFINANCE.NS** as of June 26, 2026.\n\n### Executive Summary\nThere is a notable absence of company-specific news for **BAJFINANCE.NS** over the past week, suggesting a period of stability or a lack of immediate catalysts. Globally, market activity has been concentrated in commodities (metals and...",
+        "fundamentals": null,
+        "social": null,
+        "bull": "Bull Analyst: Listen, I understand the hesitation. A bear looks at an RSI nearing 70 or a price hugging the Upper Bollinger Band and sees a \"danger zone.\" But as a Bull Analyst, I see something entirely different: **I see a powerhouse awakening.**\n\nLet\u2019s stop looking at this through a microscope of short-term volatility and start looking at the structural shift happening with...",
+        "bear": "Bear Analyst: Listen, the Bull Analyst is painting a picture of a \"powerhouse awakening,\" but if you strip away the hype, what we actually have is a classic **bull trap**. Calling this a \"structural shift\" based on a few days of price action is not analysis\u2014it\u2019s wishful thinking.\n\nLet\u2019s dismantle this \"Golden\" narrative and look at the actual risks facing **BAJFINANCE.NS**.\n\n### 1. The \"Golden\"...",
+        "trader_plan": "**Action**: Buy\n\n**Reasoning**: The stock has reclaimed the 200-day SMA (966.66) with strong MACD momentum, signaling a structural bull reversal. While RSI is elevated, the breach of the long-term average suggests institutional accumulation and an upward path of least resistance.\n\n**Entry Price**: 1000.0\n\n**Stop Loss**: 945.0\n\n**Position Sizing**: Tiered entry: 50% immediate, 50% on dip toward...",
+        "pm_decision": "**Rating**: Buy\n\n**Executive Summary**: Establish a core position at 1000.0 to capture breakout momentum, utilizing a tiered entry strategy. Maintain a tight stop-loss at 945.0 to protect against a failed 200-day SMA reclamation. Target a primary objective above 1100.0 within a medium-term window.\n\n**Investment Thesis**: The decision to Buy is driven by a structural bull reversal signaled by the decisive reclamation of the 200-day SMA (966.66), which serves as a major psychological and..."
+      }
+    },
+    {
+      "symbol": "ADANIPORTS.NS",
+      "name": "ADANI PORT & SEZ LTD",
+      "region": "IN",
+      "rating": "Overweight",
+      "direction": "BULLISH",
+      "confidence": 0.65,
+      "watch": false,
+      "screen_score": 0.6278,
+      "last_price": 1813.3,
+      "entry": 1741.7,
+      "stop_loss": 1660.0,
+      "target": 1846.0,
+      "timeframe": "medium (6-8 weeks)",
+      "timeframe_bucket": "medium",
+      "factors": [
+        "Structural play on India GDP growth",
+        "Support at 50-day SMA (1741.70)",
+        "Bearish MACD crossover momentum loss",
+        "High capital expenditure / interest rate sensitivity",
+        "Resistance level at 1846"
+      ],
+      "analysts": [
+        "market",
+        "news"
+      ],
+      "model": "gemma4:31b-cloud",
+      "latencyMs": 144980,
+      "audit_path": "C:\\Users\\Rohit\\.openclaw\\workspace\\unified-dashboard\\data\\advisory\\tauric\\ADANIPORTS.NS-2026-06-26.json",
+      "reports": {
+        "market": "# Technical Analysis Report: ADANIPORTS.NS\n**Analysis Date:** 2026-06-26  \n**Latest Trading Date:** 2026-06-24\n\n## Executive Summary\nADANIPORTS.NS is currently in a strong long-term bullish regime, characterized by a significant gap between its current price and long-term moving averages. However, short-term price action shows signs of consolidation and a cooling of momentum. While the primary...",
+        "news": "Based on the available data as of June 26, 2026, here is the comprehensive report regarding the current state of the market and its relevance to `ADANIPORTS.NS`.\n\n### Executive Summary: Market Analysis for `ADANIPORTS.NS`\n\nThe current environment is characterized by a lack of company-specific news for `ADANIPORTS.NS` over the past 30 days, suggesting a period of operational stability or a \"quiet...",
+        "fundamentals": null,
+        "social": null,
+        "bull": "Bull Analyst: Listen, I hear the cautious tones and the \"valuation trap\" warnings, but let\u2019s step back from the noise and look at the actual structural reality of `ADANIPORTS.NS`. If you\u2019re waiting for a \"quiet window\" to turn into a crash, you\u2019re missing the forest for the trees. We are looking at a dominant infrastructure powerhouse that is fundamentally decoupled from the short-term jitters of...",
+        "bear": "Bear Analyst: Let's get real here. My colleague is talking about \"concrete and steel\" as if they are a magic shield against economic gravity. But the reality is that concrete and steel are incredibly expensive to maintain, finance, and scale\u2014especially when the global monetary tide is turning against you. \n\nYou call it a \"fortress,\" but from where I'm sitting, `ADANIPORTS.NS` looks like a giant...",
+        "trader_plan": "**Action**: Buy\n\n**Reasoning**: The stock maintains a structural long-term uptrend, trading above its 200-day SMA, and acts as a primary gateway for India's GDP growth. Despite short-term MACD bearishness, the current consolidation near the 50-day SMA (1741.70) provides an attractive entry point for an Overweight position.\n\n**Entry Price**: 1741.7\n\n**Stop Loss**: 1518.72\n\n**Position Sizing**:...",
+        "pm_decision": "**Rating**: Overweight\n\n**Executive Summary**: Gradually accumulate a position using a scale-in approach near the 50-day SMA. Maintain a tight stop-loss to protect capital against macro volatility while targeting a breakout above resistance. Holding period is medium-term to capture the structural growth thesis.\n\n**Investment Thesis**: ADANIPORTS.NS serves as a structural proxy for India's GDP growth, providing a physical moat and long-term bullish trend (trading above 200-day SMA). While the..."
+      }
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "name": "ICICI BANK LTD.",
+      "region": "IN",
+      "rating": "Overweight",
+      "direction": "BULLISH",
+      "confidence": 0.65,
+      "watch": false,
+      "screen_score": 0.5967,
+      "last_price": 1373.6,
+      "entry": null,
+      "stop_loss": null,
+      "target": null,
+      "timeframe": null,
+      "timeframe_bucket": "unknown",
+      "factors": [],
+      "analysts": [
+        "market",
+        "news"
+      ],
+      "model": "gemma4:31b-cloud",
+      "latencyMs": 170540,
+      "audit_path": "C:\\Users\\Rohit\\.openclaw\\workspace\\unified-dashboard\\data\\advisory\\tauric\\ICICIBANK.NS-2026-06-26.json",
+      "reports": {
+        "market": "FINAL TRANSACTION PROPOSAL: **BUY**\n\n### Technical Analysis Report: ICICIBANK.NS (as of 2026-06-26)\n\n**Market Sentiment: Bullish**\n\nICICI Bank Limited (`ICICIBANK.NS`) is currently exhibiting a strong bullish recovery phase characterized by accelerating short-term momentum and a decisive shift in trend architecture. After a period of volatility in early June, the stock has entered a powerful...",
+        "news": "This report provides a macroeconomic and sector-specific analysis for **ICICIBANK.NS** as of June 26, 2026.\n\n### Executive Summary\nThe current environment for **ICICIBANK.NS** is characterized by a strong broader appetite for Asian equities but faces potential headwinds from inflationary pressures within the Indian economy. While specific news for ICICI Bank is limited in the past week, activity...",
+        "fundamentals": null,
+        "social": null,
+        "bull": "Bull Analyst: Listen, I hear the caution, but if you're looking at the horizon and only seeing clouds, you're missing the massive surge of momentum right in front of us. Let\u2019s be clear: **ICICIBANK.NS** isn't just \"holding its own\"; it is currently in a powerful, decisive bullish recovery phase.\n\nIf we want to talk about the real story here, we have to look at the convergence of technical...",
+        "bear": "Bear Analyst: Look, I appreciate the enthusiasm, but let\u2019s stop pretending that a vertical line on a chart is the same thing as a sustainable investment thesis. The Bull Analyst is essentially arguing that because the stock is going up, it should keep going up. That's not analysis; that's chasing a momentum trade.\n\nIf we actually step back and look at the structural risks facing **ICICIBANK.NS**,...",
+        "trader_plan": "**Action**: Buy\n\n**Reasoning**: The stock shows a strong long-term bullish trend with price above the 200 SMA. While RSI is elevated, the systemic strength of ICICI Bank and its market leadership justify a starter position, with plans to accumulate more on dips toward the 50-day SMA as per the research plan.\n\n**Entry Price**: 1373.6\n\n**Stop Loss**: 1330.0\n\n**Position Sizing**: Starter position,...",
+        "pm_decision": "**Final Trading Decision**\n\n**Ticker**: `ICICIBANK.NS`\n**Rating**: Overweight\n**Decision**: I am authorizing a starter position to capture the current momentum while maintaining strict risk controls to mitigate the overbought conditions (RSI ~69) and macro inflationary risks highlighted by the analysts. The \"Overweight\" rating reflects a commitment to the long-term bullish trend (Price > 200 SMA) but cautions against aggressive sizing at the current peak.\n\n**Trade Plan**:\n- **entry_price**:..."
+      }
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research Corporation",
+      "region": "US",
+      "rating": "Overweight",
+      "direction": "BULLISH",
+      "confidence": 0.65,
+      "watch": false,
+      "screen_score": 0.7041,
+      "last_price": 401.82,
+      "entry": 376.0,
+      "stop_loss": 352.0,
+      "target": 450.0,
+      "timeframe": "medium (6-8 weeks)",
+      "timeframe_bucket": "medium",
+      "factors": [
+        "AI-driven HBM and NAND demand growth",
+        "Hyperscaler Capex commitments as a catalyst",
+        "Institutional support established at $371",
+        "Forward P/E of 48 implies high valuation risk",
+        "Resistance at $416 and support at 10 EMA/376"
+      ],
+      "analysts": [
+        "market",
+        "news"
+      ],
+      "model": "gemma4:31b-cloud",
+      "latencyMs": 128687,
+      "audit_path": "C:\\Users\\Rohit\\.openclaw\\workspace\\unified-dashboard\\data\\advisory\\tauric\\LRCX-2026-06-26.json",
+      "reports": {
+        "market": "# Technical Analysis Report: Lam Research Corporation (LRCX)\n**Analysis Date:** 2026-06-26  \n**Latest Trading Date:** 2026-06-25\n\n## Executive Summary\nLRCX is currently in a **strong bullish trend** across all primary timeframes. The stock has experienced a massive acceleration since early 2026, moving from the $200 range to a recent high of $409.54 (on 2026-06-22). While there has been recent...",
+        "news": "## News and Macroeconomic Analysis Report: Lam Research Corporation (`LRCX`)\n**Analysis Date:** 2026-06-26\n\n### Executive Summary\n`LRCX` is currently experiencing extreme volatility driven by the broader AI-semiconductor cycle. The stock has seen massive year-to-date gains (reported up 114% in 2026), but recent trading sessions have been characterized by sharp swings. While fundamental demand for...",
+        "fundamentals": null,
+        "social": null,
+        "bull": "Bull Analyst: Listen, I understand the hesitation. When you see a stock move from the $200s to over $400 in a matter of months, the natural \"bear\" instinct is to scream \"bubble\" or \"overvalued.\" But if we stop looking at the ticker for a second and look at the actual architecture of the AI revolution, it becomes clear: **LRCX isn't just riding a wave; they are building the ocean.**\n\nLet\u2019s break...",
+        "bear": "Bear Analyst: Let\u2019s get real here. My colleague is painting a picture of a \"structural shift,\" but if you strip away the AI buzzwords, what we actually have is a classic case of **extreme momentum blindness**. Calling a forward P/E of 48 a \"myth\" isn't analysis; it's wishful thinking.\n\nLet me address the points my bullish friend is so clings to, because the gaps in that logic are where the real...",
+        "trader_plan": "**Action**: Buy\n\n**Reasoning**: The structural demand for AI infrastructure and High-Bandwidth Memory (HBM) provides a strong fundamental floor for LRCX. While valuation is high, the massive Capex from hyperscalers outweighs short-term macro risks, and strong institutional support at $371 validates a bullish outlook.\n\n**Entry Price**: 400.0\n\n**Stop Loss**: 300.0\n\n**Position Sizing**: 50% initial,...",
+        "pm_decision": "**Rating**: Overweight\n\n**Executive Summary**: Establish a layered position in LRCX focusing on AI-driven HBM demand. Entry is targeted at the 10 EMA (~$376) to optimize risk-reward, with a tight stop-loss at structural support to prevent capital impairment. Target is $450 with a medium-term horizon.\n\n**Investment Thesis**: LRCX serves as an essential 'picks and shovels' provider for the AI infrastructure shift, specifically High-Bandwidth Memory (HBM) and NAND, creating a structural demand..."
+      }
+    }
+  ]
+}

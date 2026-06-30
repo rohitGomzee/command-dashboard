@@ -49,7 +49,7 @@ export function WinRateChart() {
             backdropFilter: 'blur(24px)',
           }}
           labelStyle={{ color: '#b0b0c0', marginBottom: '8px' }}
-          formatter={(value: number) => [`${value}%`, 'Win Rate']}
+          formatter={(value) => [`${value}%`, 'Win Rate']}
         />
         <Area
           type="monotone"

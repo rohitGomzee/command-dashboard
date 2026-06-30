@@ -46,7 +46,7 @@ export function Sidebar() {
         )}
         <button
           onClick={() => setCollapsed(!collapsed)}
-          className="p-1.5 rounded hover:bg-[var(--bg-elevated)] text-[var(--text-muted)] hover:text-white transition-colors"
+          className="p-1.5 rounded hover:bg-[var(--bg-elevated)] text-[var(--text-muted)] hover:text-white transition-colors motion-reduce:transition-none"
         >
           {collapsed ? <ChevronRight className="w-4 h-4" /> : <ChevronLeft className="w-4 h-4" />}
         </button>
@@ -85,7 +85,7 @@ export function Sidebar() {
         <div className="p-4 border-t border-[var(--border-subtle)]">
           <div className="p-3 rounded-lg bg-[var(--bg-elevated)] border border-[var(--border-subtle)]">
             <div className="flex items-center gap-2 mb-2">
-              <div className="w-2 h-2 rounded-full bg-[var(--accent-success)] animate-pulse" />
+              <div className="w-2 h-2 rounded-full bg-[var(--accent-success)] animate-pulse motion-reduce:animate-none" />
               <span className="text-xs font-medium text-white">All systems operational</span>
             </div>
             <p className="text-[10px] text-[var(--text-muted)]">

@@ -1,12 +1,16 @@
 'use client'
 
 import { useState } from 'react'
-import { Bot, Activity, CheckCircle, Clock, Cpu, HardDrive, MessageSquare, Play, Pause } from 'lucide-react'
+import { Bot, Activity, CheckCircle, Clock, Cpu, HardDrive, MessageSquare, Play, Pause, Eye, EyeOff } from 'lucide-react'
 import { Card } from '@/components/ui/Card'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Avatar, AvatarFallback } from '@/components/ui/avatar'
 import { Progress } from '@/components/ui/progress'
+import { Checkbox } from '@/components/ui/Checkbox'
+import { useModal } from '@/components/modal-provider'
+import { useLocalStorage } from '@/hooks/useLocalStorage'
+import { HomeButton } from '@/components/home-button'
 import { cn } from '@/lib/utils'
 
 interface Agent {
@@ -27,6 +31,8 @@ interface Task {
   status: 'todo' | 'in-progress' | 'review' | 'done'
   assignee?: string
   priority: 'low' | 'medium' | 'high'
+  description?: string
+  createdAt?: string
 }
 
 const agents: Agent[] = [
@@ -35,18 +41,32 @@ const agents: Agent[] = [
   { id: 'nano', name: 'Nano', role: 'Personal Assistant', status: 'idle', task: 'Awaiting tasks', cpu: 2, memory: 124, uptime: '94.5%', lastActive: 'Yesterday' },
   { id: 'rudra', name: 'Rudra', role: 'Security Monitor', status: 'active', task: 'System health checks', cpu: 5, memory: 156, uptime: '99.8%', lastActive: '5 min ago' },
   { id: 'elena', name: 'Elena', role: 'Social Media Manager', status: 'offline', task: 'Not deployed', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'research-analyst', name: 'Meera', role: 'AI Research Analyst', status: 'idle', task: 'Market & competitor research, SWOT, decision frameworks', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'cro-expert', name: 'Sara', role: 'Landing Page CRO Expert', status: 'idle', task: 'CRO audits, headline/CTA rewrites, A/B testing, scoring', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'workflow-architect', name: 'Kabir', role: 'AI Workflow Architect', status: 'idle', task: 'AI automations, agent workflows, tool stacks, roadmaps', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'growth-consultant', name: 'Ananya', role: 'Business Growth Consultant', status: 'idle', task: 'Business audit, bottleneck analysis, scaling strategy', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'ceo-advisor', name: 'Rohan', role: 'CEO Advisor', status: 'idle', task: 'Founder coaching, decision frameworks, prioritization', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'chief-content-officer', name: 'Leela', role: 'Chief Content Officer', status: 'idle', task: 'Content strategy, 30+ scored ideas, calendars, platform intel', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'campaign-planner', name: 'Maya', role: 'Marketing Campaign Planner', status: 'idle', task: 'Multi-channel campaigns, launches, GTM, offer optimization', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'newsletter-writer', name: 'Nikhil', role: 'Newsletter Writer', status: 'idle', task: 'Newsletters, scored subject lines, editorial standards, repurposing', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'prompt-optimizer', name: 'Pranav', role: 'Prompt Optimizer', status: 'idle', task: 'Prompt engineering, model-specific tuning, prompt scoring', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'saas-validator', name: 'Vivek', role: 'SaaS Idea Validator', status: 'idle', task: 'Startup validation, scorecard, red flags, MVP plan', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'ux-auditor', name: 'Ishaan', role: 'UX & Product Auditor', status: 'idle', task: 'UX/CRO/product audits, journey maps, UX scorecards', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
+  { id: 'youtube-producer', name: 'Yuki', role: 'YouTube Producer', status: 'idle', task: 'Video scripts, packaging, retention engineering, channel growth', cpu: 0, memory: 0, uptime: 'N/A', lastActive: 'Never' },
 ]
 
 const tasks: Task[] = [
-  { id: '1', title: 'Review NIFTY signals from Hansal', status: 'done', assignee: 'hansal', priority: 'high' },
-  { id: '2', title: 'Update dashboard color scheme', status: 'in-progress', assignee: 'khaleesi', priority: 'medium' },
-  { id: '3', title: 'Deploy Elena for Instagram posts', status: 'todo', assignee: 'elena', priority: 'low' },
-  { id: '4', title: 'Security audit of API endpoints', status: 'review', assignee: 'rudra', priority: 'high' },
-  { id: '5', title: 'Optimize signal generation latency', status: 'in-progress', assignee: 'hansal', priority: 'high' },
+  { id: '1', title: 'Review NIFTY signals from Hansal', status: 'done', assignee: 'hansal', priority: 'high', description: 'Cross-check the latest NIFTY options signals against broker tape. Flag divergences > 5%.', createdAt: '2026-06-15' },
+  { id: '2', title: 'Update dashboard color scheme', status: 'in-progress', assignee: 'khaleesi', priority: 'medium', description: 'Move primary accent from cyan to a warmer hue. Update tokens in globals.css.', createdAt: '2026-06-14' },
+  { id: '3', title: 'Deploy Elena for Instagram posts', status: 'todo', assignee: 'elena', priority: 'low', description: 'Wire Elena agent to the Instagram content pipeline. Schedule first post.', createdAt: '2026-06-16' },
+  { id: '4', title: 'Security audit of API endpoints', status: 'review', assignee: 'rudra', priority: 'high', description: 'Review all /api routes for auth, rate limiting, input validation.', createdAt: '2026-06-13' },
+  { id: '5', title: 'Optimize signal generation latency', status: 'in-progress', assignee: 'hansal', priority: 'high', description: 'Target sub-200ms signal generation. Profile hot paths in the signal engine.', createdAt: '2026-06-12' },
 ]
 
 export default function AgentsPage() {
-  const [selectedAgent, setSelectedAgent] = useState<string | null>(null)
+  const modal = useModal()
+  const [doneTasks, setDoneTasks] = useLocalStorage<Record<string, boolean>>('dashboard:tasks:done', {})
+  const [showCompleted, setShowCompleted] = useState(true)
 
   const getStatusColor = (status: Agent['status']) => {
     switch (status) {
@@ -72,12 +92,29 @@ export default function AgentsPage() {
     { id: 'done' as const, label: 'Done' },
   ]
 
+  const toggleTask = (id: string) =>
+    setDoneTasks((prev) => ({ ...prev, [id]: !prev[id] }))
+
+  const openAgent = (agent: Agent) =>
+    modal.show({ kind: 'agent', data: agent })
+
+  const openTask = (task: Task) =>
+    modal.show({
+      kind: 'task',
+      data: {
+        ...task,
+        description: task.description,
+        createdAt: task.createdAt,
+      },
+    })
+
   return (
     <div className="flex min-h-screen flex-col">
       {/* Header */}
       <header className="border-b border-border bg-card px-4 py-3 lg:px-6">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
+            <HomeButton />
             <Bot className="h-6 w-6 text-primary" />
             <div>
               <h1 className="font-mono text-lg font-semibold tracking-tight text-foreground">Agents Fleet</h1>
@@ -92,19 +129,16 @@ export default function AgentsPage() {
         </div>
       </header>
 
-      <main className="flex-1 overflow-auto p-4 lg:p-6">
+      <main id="main-content" className="flex-1 overflow-auto p-4 lg:p-6">
         <div className="mx-auto max-w-[1800px] space-y-4">
-          
-          {/* Agent Status Grid */}
+
+          {/* Agent Status Grid — click any card to open the detail modal */}
           <section className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-5">
             {agents.map((agent) => (
-              <Card 
+              <Card
                 key={agent.id}
-                className={cn(
-                  "cursor-pointer rounded-lg border-border bg-card p-4 transition-all hover:border-primary/40",
-                  selectedAgent === agent.id && "border-primary/60 bg-primary/5"
-                )}
-                onClick={() => setSelectedAgent(agent.id)}
+                className="cursor-pointer rounded-lg border-border bg-card p-4 transition-all hover:border-primary/40 hover:scale-[1.01]"
+                onClick={() => openAgent(agent)}
               >
                 <div className="flex items-start justify-between">
                   <Avatar className="h-10 w-10 border border-border">
@@ -115,7 +149,7 @@ export default function AgentsPage() {
                   <Badge variant="outline" className={cn("h-5 text-[10px]", getStatusColor(agent.status))}>
                     <span className={cn(
                       "mr-1 inline-block h-1 w-1 rounded-full",
-                      agent.status === 'active' || agent.status === 'busy' ? "bg-current animate-pulse" : "bg-current"
+                      agent.status === 'active' || agent.status === 'busy' ? "bg-current animate-pulse motion-reduce:animate-none" : "bg-current"
                     )} />
                     {agent.status.toUpperCase()}
                   </Badge>
@@ -142,7 +176,7 @@ export default function AgentsPage() {
                     <span className="font-mono text-foreground">{agent.cpu}%</span>
                   </div>
                   <Progress value={agent.cpu} className="h-1" />
-                  
+
                   <div className="flex items-center justify-between text-xs">
                     <span className="flex items-center gap-1 text-muted-foreground">
                       <HardDrive className="h-3 w-3" />
@@ -161,21 +195,39 @@ export default function AgentsPage() {
             ))}
           </section>
 
-          {/* Task Board (Kanban) */}
+          {/* Task Board (Kanban) — click any task to open detail modal + tick to complete */}
           <section>
             <div className="mb-3 flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <CheckCircle className="h-5 w-5 text-primary" />
                 <h2 className="font-mono text-sm font-semibold uppercase tracking-wide text-foreground">Task Board</h2>
+                <Badge variant="outline" className="h-5 text-[10px]">
+                  {Object.values(doneTasks).filter(Boolean).length}/{tasks.length} done
+                </Badge>
               </div>
-              <Button size="sm" className="h-7 text-xs">
-                + New Task
-              </Button>
+              <div className="flex items-center gap-2">
+                <Button
+                  size="sm"
+                  variant="outline"
+                  className="h-7 text-xs"
+                  onClick={() => setShowCompleted((v) => !v)}
+                >
+                  {showCompleted ? <EyeOff className="mr-1.5 h-3 w-3" /> : <Eye className="mr-1.5 h-3 w-3" />}
+                  {showCompleted ? 'Hide done' : 'Show done'}
+                </Button>
+                <Button size="sm" className="h-7 text-xs">
+                  + New Task
+                </Button>
+              </div>
             </div>
 
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
               {columns.map((column) => {
-                const columnTasks = tasks.filter(t => t.status === column.id)
+                const columnTasks = tasks.filter(t => {
+                  if (t.status !== column.id) return false
+                  if (column.id === 'done' && !showCompleted) return false
+                  return true
+                })
                 return (
                   <Card key={column.id} className="rounded-lg border-border bg-card">
                     <div className="border-b border-border px-3 py-2">
@@ -188,106 +240,75 @@ export default function AgentsPage() {
                         </Badge>
                       </div>
                     </div>
-                    
+
                     <div className="space-y-2 p-3">
-                      {columnTasks.map((task) => (
-                        <Card key={task.id} className="cursor-pointer rounded border-border bg-card p-3 transition-colors hover:border-primary/40">
-                          <div className="mb-2 flex items-start justify-between">
-                            <p className="text-xs font-medium text-foreground">{task.title}</p>
-                            {task.assignee && (
-                              <Avatar className="h-5 w-5">
-                                <AvatarFallback className="bg-muted text-[9px]">
-                                  {agents.find(a => a.id === task.assignee)?.name.slice(0, 2).toUpperCase()}
-                                </AvatarFallback>
-                              </Avatar>
+                      {columnTasks.map((task) => {
+                        const isDone = !!doneTasks[task.id]
+                        return (
+                          <Card
+                            key={task.id}
+                            className={cn(
+                              "rounded border-border bg-card p-3 transition-colors motion-reduce:transition-none hover:border-primary/40",
+                              isDone && "opacity-60"
                             )}
-                          </div>
-                          
-                          <div className="flex items-center justify-between">
-                            <Badge variant="outline" className={cn("h-4 text-[9px]", getPriorityColor(task.priority))}>
-                              {task.priority.toUpperCase()}
-                            </Badge>
-                            {task.assignee && (
-                              <span className="text-[10px] text-muted-foreground">
-                                @{agents.find(a => a.id === task.assignee)?.name}
-                              </span>
-                            )}
-                          </div>
-                        </Card>
-                      ))}
+                          >
+                            <div className="mb-2 flex items-start gap-2">
+                              <div
+                                className="pt-0.5"
+                                onClick={(e) => e.stopPropagation()}
+                              >
+                                <Checkbox.Root
+                                  checked={isDone}
+                                  onCheckedChange={() => toggleTask(task.id)}
+                                />
+                              </div>
+                              <div
+                                className="flex-1 cursor-pointer"
+                                onClick={() => openTask(task)}
+                              >
+                                <p className={cn(
+                                  "text-xs font-medium text-foreground",
+                                  isDone && "line-through"
+                                )}>
+                                  {task.title}
+                                </p>
+                              </div>
+                              {task.assignee && (
+                                <Avatar className="h-5 w-5">
+                                  <AvatarFallback className="bg-muted text-[9px]">
+                                    {agents.find(a => a.id === task.assignee)?.name.slice(0, 2).toUpperCase()}
+                                  </AvatarFallback>
+                                </Avatar>
+                              )}
+                            </div>
+
+                            <div
+                              className="flex cursor-pointer items-center justify-between"
+                              onClick={() => openTask(task)}
+                            >
+                              <Badge variant="outline" className={cn("h-4 text-[9px]", getPriorityColor(task.priority))}>
+                                {task.priority.toUpperCase()}
+                              </Badge>
+                              {task.assignee && (
+                                <span className="text-[10px] text-muted-foreground">
+                                  @{agents.find(a => a.id === task.assignee)?.name}
+                                </span>
+                              )}
+                            </div>
+                          </Card>
+                        )
+                      })}
+                      {columnTasks.length === 0 && (
+                        <p className="py-4 text-center text-[10px] text-muted-foreground">
+                          No tasks
+                        </p>
+                      )}
                     </div>
                   </Card>
                 )
               })}
             </div>
           </section>
-
-          {/* Selected Agent Detail Panel */}
-          {selectedAgent && (
-            <section>
-              <Card className="rounded-lg border-border bg-card">
-                <div className="border-b border-border px-4 py-3">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-3">
-                      <Avatar className="h-8 w-8 border border-border">
-                        <AvatarFallback className="bg-muted font-mono text-sm font-semibold">
-                          {agents.find(a => a.id === selectedAgent)?.name.slice(0, 2).toUpperCase()}
-                        </AvatarFallback>
-                      </Avatar>
-                      <div>
-                        <h3 className="font-mono text-sm font-semibold text-foreground">
-                          {agents.find(a => a.id === selectedAgent)?.name}
-                        </h3>
-                        <p className="text-xs text-muted-foreground">
-                          {agents.find(a => a.id === selectedAgent)?.role}
-                        </p>
-                      </div>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <Button size="sm" variant="outline" className="h-7 text-xs">
-                        <MessageSquare className="mr-1.5 h-3 w-3" />
-                        Chat
-                      </Button>
-                      <Button size="sm" className="h-7 text-xs">
-                        {selectedAgent === 'hansal' ? (
-                          <><Pause className="mr-1.5 h-3 w-3" /> Pause</>
-                        ) : (
-                          <><Play className="mr-1.5 h-3 w-3" /> Start</>
-                        )}
-                      </Button>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-2 gap-4 p-4 md:grid-cols-4">
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Status</p>
-                    <Badge className={cn("mt-1 h-5 text-xs", getStatusColor(agents.find(a => a.id === selectedAgent)?.status || 'offline'))}>
-                      {agents.find(a => a.id === selectedAgent)?.status.toUpperCase()}
-                    </Badge>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Current Task</p>
-                    <p className="mt-1 truncate text-sm text-foreground">
-                      {agents.find(a => a.id === selectedAgent)?.task || 'None'}
-                    </p>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Last Active</p>
-                    <p className="mt-1 text-sm text-foreground">
-                      {agents.find(a => a.id === selectedAgent)?.lastActive}
-                    </p>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Uptime</p>
-                    <p className="mt-1 text-sm text-foreground">
-                      {agents.find(a => a.id === selectedAgent)?.uptime}
-                    </p>
-                  </div>
-                </div>
-              </Card>
-            </section>
-          )}
 
         </div>
       </main>

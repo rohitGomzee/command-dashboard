@@ -55,7 +55,7 @@ export function CapitalGrowthChart() {
             backdropFilter: 'blur(24px)',
           }}
           labelStyle={{ color: '#b0b0c0', marginBottom: '8px' }}
-          formatter={(value: number) => [`₹${value.toLocaleString()}`, 'Capital']}
+          formatter={(value) => [typeof value === 'number' ? `₹${value.toLocaleString()}` : '', 'Capital']}
         />
         <Area
           type="monotone"

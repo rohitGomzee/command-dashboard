@@ -1,0 +1,151 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-06-24T19:38:00+05:30",
+  "owner": "Rohit",
+  "enforcer": "no-one + hansal bot",
+  "source": "memory/MEMORY.md trading rules + tax-report-fy26-27.md evidence",
+  "hard_blocks": [
+    {
+      "rule_id": "NO_SENSEX_OPTIONS",
+      "name": "SENSEX options forbidden",
+      "rationale": "FY 2026-27 Q1: 191 SENSEX trades, 49% WR, -47,100 INR (76% of total F&O loss). Worst single trade: NIFTY 24500 CE 10 entries, -19,508. SENSEX options consistently produce asymmetric losses.",
+      "evidence": "memory/hansal/tax-report-fy26-27.md",
+      "scope": ["signal-gate", "paper-trading", "live-execution"],
+      "applies_to": {
+        "agents": ["hansal", "no-one"],
+        "markets": ["indian"],
+        "underlying": ["SENSEX"],
+        "instrument_types": ["OPTIONS"],
+        "exchanges": ["BSE"]
+      },
+      "override": "HUMAN_EXPLICIT_REQUIRED",
+      "ttl": "permanent until 3 consecutive profitable months with SENSEX re-enabled"
+    },
+    {
+      "rule_id": "NO_AVERAGING_DOWN",
+      "name": "Never average down into losers",
+      "rationale": "Averaging down accounts for 85% of FY 2026-27 F&O loss. 39 contracts traded 3+ times. Top losses: NIFTY 24500 CALL 10 entries -19,508; SENSEX 78700 CALL 18 entries -12,807.",
+      "evidence": "memory/hansal/tax-report-fy26-27.md",
+      "scope": ["signal-gate", "paper-trading", "live-execution"],
+      "applies_to": {
+        "agents": ["hansal", "no-one", "rahul"],
+        "markets": ["indian", "us", "btcusd"],
+        "actions": ["ADD_TO_LOSER", "PYRAMID_INTO_LOSS"]
+      },
+      "enforcement": "If a position is in PnL < 0 and a new ENTRY signal arrives for the same underlying+strike+side+week, VETO.",
+      "override": "HUMAN_EXPLICIT_REQUIRED"
+    },
+    {
+      "rule_id": "MAX_3_TRADES_PER_DAY",
+      "name": "Maximum 3 trades per day per agent",
+      "rationale": "Apr 16, 2026: 67 trades in 1 day, -30,949 INR. Apr 9: 13 trades, 0 wins. Overtrading on bad days is a top-3 loss driver.",
+      "evidence": "memory/MEMORY.md (overtrading pattern) + tax-report-fy26-27.md",
+      "scope": ["paper-trading", "live-execution"],
+      "applies_to": {
+        "agents": ["hansal", "rahul"],
+        "markets": ["indian", "us", "btcusd"]
+      },
+      "limit": 3,
+      "window": "ist_day",
+      "override": "HUMAN_EXPLICIT_REQUIRED"
+    },
+    {
+      "rule_id": "MAX_1_LOT_PER_TRADE",
+      "name": "Maximum 1 lot per trade on 15K capital",
+      "rationale": "Position sizing inconsistent; up to 200+ lots on single strike. 1 lot = 65 qty (NIFTY) = ~2,500 INR margin per trade, leaving headroom for stop loss.",
+      "evidence": "memory/MEMORY.md (position sizing rule)",
+      "scope": ["paper-trading", "live-execution"],
+      "applies_to": {
+        "agents": ["hansal", "rahul"],
+        "markets": ["indian"]
+      },
+      "max_lots": 1,
+      "capital_threshold_inr": 25000,
+      "scale_up_plan": "After 2 consecutive profitable months, increase to 2 lots per trade"
+    },
+    {
+      "rule_id": "STOP_LOSS_BEFORE_ENTRY",
+      "name": "Define stop loss before entry, cut immediately",
+      "rationale": "Options go from 100 to 0; no stop = ride to zero. FY 2026-27: 15 zero-exit trades -16,037 INR (3x worse than FY 25-26).",
+      "evidence": "memory/MEMORY.md (loss pattern #2)",
+      "scope": ["paper-trading", "live-execution"],
+      "applies_to": {
+        "agents": ["hansal", "rahul"],
+        "markets": ["indian", "us", "btcusd"]
+      },
+      "max_loss_pct_of_premium": 0.30,
+      "max_loss_pct_of_capital_per_trade": 0.02,
+      "enforcement": "No trade placement without stop_loss_pct or stop_loss_price in signal"
+    },
+    {
+      "rule_id": "VIX_SWEET_SPOT_12_18",
+      "name": "Trade only when India VIX is 12-18",
+      "rationale": "VIX < 12 = premiums unattractive. VIX > 18 = risk premium too high, false signals.",
+      "evidence": "added to signal-gate 2026-06-24",
+      "scope": ["signal-gate"],
+      "applies_to": {
+        "agents": ["hansal"],
+        "markets": ["indian"]
+      },
+      "vix_min": 12,
+      "vix_max": 18
+    },
+    {
+      "rule_id": "AVOID_OPEN_CLOSE_30MIN",
+      "name": "Skip 9:15-9:45 and 15:00-15:30 IST",
+      "rationale": "Opening 30 min: high volatility, false breakouts. Closing 30 min: illiquid, expiry-related volatility.",
+      "evidence": "added to signal-gate 2026-06-24",
+      "scope": ["signal-gate"],
+      "applies_to": {
+        "agents": ["hansal", "rahul"],
+        "markets": ["indian"]
+      },
+      "block_windows_ist": [
+        {"start": "09:15", "end": "09:45", "reason": "opening_volatility"},
+        {"start": "15:00", "end": "15:30", "reason": "closing_illiquidity"}
+      ]
+    },
+    {
+      "rule_id": "DAILY_STOP_LOSS_2PCT",
+      "name": "Daily stop loss at -2% of capital",
+      "rationale": "Hard daily cap. 1 losing streak should not wipe a week.",
+      "scope": ["paper-trading", "live-execution"],
+      "applies_to": {
+        "agents": ["hansal", "rahul"]
+      },
+      "max_daily_loss_pct": 0.02,
+      "enforcement": "After -2% daily PnL, no more entries until next day"
+    }
+  ],
+  "soft_rules": [
+    {
+      "rule_id": "PREFER_NIFTY_OVER_BANKNIFTY_FOR_TREND",
+      "name": "Use NIFTY for trend plays, BANKNIFTY for credit spreads",
+      "rationale": "NIFTY = more liquid, tighter spreads. BANKNIFTY = wider strikes (100pt), better for credit spreads."
+    },
+    {
+      "rule_id": "FAVOR_CALLS_OVER_PUTS",
+      "name": "Calls historically more profitable than puts",
+      "rationale": "FY 25-26: Calls +11K, Puts -5.7K. Asymmetric upside capture."
+    },
+    {
+      "rule_id": "EXIT_50PCT_PROFIT",
+      "name": "Close at 50% of max profit",
+      "rationale": "Avoid giving back unrealized gains. Standard options premium decay strategy."
+    }
+  ],
+  "scale_up_plan": {
+    "current_capital_inr": 15000,
+    "target_capital_inr": 150000,
+    "milestones": [
+      {"trades_to_next": 50, "win_rate_required": 0.55, "action": "Increase to 2 lots per trade"},
+      {"trades_to_next": 100, "win_rate_required": 0.55, "action": "Increase to 3 lots per trade"},
+      {"trades_to_next": 200, "win_rate_required": 0.55, "action": "Scale to 50K capital, consider adding new strategies"}
+    ]
+  },
+  "evidence_log": {
+    "tax_report_fy26_27": "memory/hansal/tax-report-fy26-27.md",
+    "30_day_analysis": "memory/MEMORY.md (30-Day Trade Analysis section)",
+    "loss_patterns": "memory/MEMORY.md (Loss Patterns Identified section)"
+  }
+}

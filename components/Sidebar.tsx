@@ -9,12 +9,14 @@ import {
   Camera, 
   Bot, 
   Server,
-  Sparkles
+  Sparkles,
+  Mic
 } from 'lucide-react';
 
 const navItems = [
   { href: '/', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/trading', label: 'Trading', icon: TrendingUp },
+  { href: '/jarvis', label: 'JARVIS', icon: Mic },
   { href: '/airbnb', label: 'Airbnb', icon: Home },
   { href: '/instagram', label: 'Instagram', icon: Camera },
   { href: '/agents', label: 'Agents', icon: Bot },

@@ -58,7 +58,7 @@ export function Sidebar() {
                   type="button"
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "group flex items-center gap-3 rounded-md px-3 py-2 text-sm transition-colors",
+                    "group flex items-center gap-3 rounded-md px-3 py-2 text-sm transition-colors motion-reduce:transition-none",
                     active
                       ? "bg-sidebar-accent text-sidebar-accent-foreground"
                       : "text-sidebar-foreground hover:bg-sidebar-accent/60 hover:text-foreground",
@@ -87,7 +87,7 @@ export function Sidebar() {
         <div className="flex items-center justify-between rounded-md bg-sidebar-accent px-3 py-2.5">
           <div className="flex items-center gap-2">
             <span className="relative flex size-2">
-              <span className="absolute inline-flex size-full animate-ping rounded-full bg-positive opacity-60" />
+              <span className="absolute inline-flex size-full animate-ping motion-reduce:animate-none rounded-full bg-positive opacity-60" />
               <span className="relative inline-flex size-2 rounded-full bg-positive" />
             </span>
             <span className="font-mono text-xs text-sidebar-foreground">LIVE</span>

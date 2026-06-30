@@ -1,0 +1,693 @@
+{
+  "date": "2026-06-30",
+  "slots": [
+    {
+      "slot": "09:00",
+      "window": "09:15-11:30",
+      "label": "morning",
+      "generated_at": "2026-06-30T09:04:28+05:30",
+      "ok": true,
+      "indices": {
+        "NIFTY": {
+          "ok": true,
+          "symbol": "NIFTY",
+          "yahoo": "^NSEI",
+          "direction": "BULLISH",
+          "rating": "Overweight",
+          "confidence": 0.65,
+          "entry": 23846,
+          "stop_loss": 22354,
+          "target": 24882,
+          "timeframe": "medium (6-8 weeks)",
+          "factors": [
+            "Longest winning streak of the year",
+            "Bullish MACD acceleration",
+            "50-day SMA reclamation at 23,846",
+            "RSI in 'Goldilocks' zone (53.89)",
+            "200-day SMA resistance at 24,882",
+            "Inflation risk limiting RBI rate cuts"
+          ],
+          "regime_hint": "The following is a comprehensive technical analysis for the NIFTY 50 index (`^NSEI`) as of June 30, 2026, based on market data ending June 29, 2026.\n\n### Trend Analysis\nThe index is currently in a **complex transition phase**, exhibiting a short-term bullish recovery within a broader long-term bearish framework.\n\n*   **Long-Term Bearishness:** The index is trading significantly below its 200-day...",
+          "r_r": 0.69,
+          "latency_ms": 150184,
+          "model": "gemma4:31b-cloud"
+        },
+        "BANKNIFTY": {
+          "ok": true,
+          "symbol": "BANKNIFTY",
+          "yahoo": "^NSEBANK",
+          "direction": "BULLISH",
+          "rating": "Overweight",
+          "confidence": 0.65,
+          "entry": 57419,
+          "stop_loss": 57000,
+          "target": 59580,
+          "timeframe": "short (3-4 weeks)",
+          "factors": [
+            "Reclamation of 200 SMA (57,121)",
+            "Positive MACD and RSI at 61.92",
+            "Price holding above 10 EMA (57,419)",
+            "Absence of negative macro catalysts",
+            "Targeting Upper Bollinger Band (59,580)"
+          ],
+          "regime_hint": "# Technical Analysis Report: ^NSEBANK (NIFTY BANK)\n**Date:** June 30, 2026\n**Analysis Period:** June 2026 - Present\n\n## Executive Summary\nThe `^NSEBANK` index is currently exhibiting a **bullish intermediate-to-long-term trend** characterized by a strong recovery from early June lows. While the most recent session (2026-06-29) showed some profit-taking and a slight pullback, the overall...",
+          "r_r": 5.16,
+          "latency_ms": 116886,
+          "model": "gemma4:31b-cloud"
+        }
+      },
+      "strikes": {
+        "NIFTY": {
+          "thesis": {
+            "ok": true,
+            "symbol": "NIFTY",
+            "yahoo": "^NSEI",
+            "direction": "BULLISH",
+            "rating": "Overweight",
+            "confidence": 0.65,
+            "entry": 23846,
+            "stop_loss": 22354,
+            "target": 24882,
+            "timeframe": "medium (6-8 weeks)",
+            "factors": [
+              "Longest winning streak of the year",
+              "Bullish MACD acceleration",
+              "50-day SMA reclamation at 23,846",
+              "RSI in 'Goldilocks' zone (53.89)",
+              "200-day SMA resistance at 24,882",
+              "Inflation risk limiting RBI rate cuts"
+            ],
+            "regime_hint": "The following is a comprehensive technical analysis for the NIFTY 50 index (`^NSEI`) as of June 30, 2026, based on market data ending June 29, 2026.\n\n### Trend Analysis\nThe index is currently in a **complex transition phase**, exhibiting a short-term bullish recovery within a broader long-term bearish framework.\n\n*   **Long-Term Bearishness:** The index is trading significantly below its 200-day...",
+            "r_r": 0.69,
+            "latency_ms": 150184,
+            "model": "gemma4:31b-cloud"
+          },
+          "strikes": {
+            "underlying": "NIFTY",
+            "spreadType": "BULL_PUT",
+            "shortStrike": 24050,
+            "longStrike": 24000,
+            "netCredit": 22.57,
+            "maxLoss": 27.43,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "reason": "Credit spread BULL_PUT NIFTY 24050/24000 | VIX 14.0 | σ 16.9% | 3 lot | credit ₹22.57 | max loss ₹6172",
+            "confidence": 0.7666666666666666,
+            "signal_type": "CREDIT_SPREAD"
+          },
+          "signal": {
+            "action": "ENTRY",
+            "type": "PUT",
+            "underlying": "NIFTY",
+            "strike": 24050,
+            "shortStrike": 24050,
+            "longStrike": 24000,
+            "spreadType": "BULL_PUT",
+            "netCredit": 22.57,
+            "maxLoss": 27.43,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "signal_type": "CREDIT_SPREAD",
+            "reason": "Credit spread BULL_PUT NIFTY 24050/24000 | VIX 14.0 | σ 16.9% | 3 lot | credit ₹22.57 | max loss ₹6172",
+            "confidence": 0.7666666666666666,
+            "stopLossPct": 0.3,
+            "targetPct": 0.5
+          },
+          "gate": {
+            "decision": "ENTRY",
+            "reason": "Approved by regime gate",
+            "regime": "RANGE",
+            "playbook": "C",
+            "gatedSignal": {
+              "action": "ENTRY",
+              "type": "PUT",
+              "underlying": "NIFTY",
+              "strike": 24050,
+              "shortStrike": 24050,
+              "longStrike": 24000,
+              "spreadType": "BULL_PUT",
+              "netCredit": 22.57,
+              "maxLoss": 27.43,
+              "lotCount": 3,
+              "expiryDate": "2026-07-02",
+              "dte": 5,
+              "signal_type": "CREDIT_SPREAD",
+              "reason": "Credit spread BULL_PUT NIFTY 24050/24000 | VIX 14.0 | σ 16.9% | 3 lot | credit ₹22.57 | max loss ₹6172",
+              "confidence": 0.7666666666666666,
+              "stopLossPct": 0.3,
+              "targetPct": 0.5,
+              "regime": "RANGE",
+              "playbook": "C",
+              "playbookApproved": true,
+              "indicators": {
+                "adx": 14.18,
+                "rsi": 53.89,
+                "vix": 14,
+                "priceVs200ma": -1
+              }
+            }
+          },
+          "indicators": {
+            "adx": 14.18,
+            "rsi": 53.89,
+            "priceVs200ma": -1,
+            "vix": 14
+          }
+        },
+        "BANKNIFTY": {
+          "thesis": {
+            "ok": true,
+            "symbol": "BANKNIFTY",
+            "yahoo": "^NSEBANK",
+            "direction": "BULLISH",
+            "rating": "Overweight",
+            "confidence": 0.65,
+            "entry": 57419,
+            "stop_loss": 57000,
+            "target": 59580,
+            "timeframe": "short (3-4 weeks)",
+            "factors": [
+              "Reclamation of 200 SMA (57,121)",
+              "Positive MACD and RSI at 61.92",
+              "Price holding above 10 EMA (57,419)",
+              "Absence of negative macro catalysts",
+              "Targeting Upper Bollinger Band (59,580)"
+            ],
+            "regime_hint": "# Technical Analysis Report: ^NSEBANK (NIFTY BANK)\n**Date:** June 30, 2026\n**Analysis Period:** June 2026 - Present\n\n## Executive Summary\nThe `^NSEBANK` index is currently exhibiting a **bullish intermediate-to-long-term trend** characterized by a strong recovery from early June lows. While the most recent session (2026-06-29) showed some profit-taking and a slight pullback, the overall...",
+            "r_r": 5.16,
+            "latency_ms": 116886,
+            "model": "gemma4:31b-cloud"
+          },
+          "strikes": {
+            "underlying": "BANKNIFTY",
+            "spreadType": "BULL_PUT",
+            "shortStrike": 57600,
+            "longStrike": 57500,
+            "netCredit": 44.93,
+            "maxLoss": 55.07,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "reason": "Credit spread BULL_PUT BANKNIFTY 57600/57500 | VIX 14.0 | σ 23.7% | 3 lot | credit ₹44.93 | max loss ₹4956",
+            "confidence": 0.7666666666666666,
+            "signal_type": "CREDIT_SPREAD"
+          },
+          "signal": {
+            "action": "ENTRY",
+            "type": "PUT",
+            "underlying": "BANKNIFTY",
+            "strike": 57600,
+            "shortStrike": 57600,
+            "longStrike": 57500,
+            "spreadType": "BULL_PUT",
+            "netCredit": 44.93,
+            "maxLoss": 55.07,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "signal_type": "CREDIT_SPREAD",
+            "reason": "Credit spread BULL_PUT BANKNIFTY 57600/57500 | VIX 14.0 | σ 23.7% | 3 lot | credit ₹44.93 | max loss ₹4956",
+            "confidence": 0.7666666666666666,
+            "stopLossPct": 0.3,
+            "targetPct": 0.5
+          },
+          "gate": {
+            "decision": "VETO",
+            "reason": "Playbook C not allowed in regime TREND",
+            "regime": "TREND",
+            "playbook": "C"
+          },
+          "indicators": {
+            "adx": 21.31,
+            "rsi": 61.92,
+            "priceVs200ma": 1,
+            "vix": 14
+          }
+        }
+      },
+      "computed_ok": true,
+      "hansal_ok": true,
+      "hansal_report": "NIFTY: BULLISH per TradingAgents (Overweight, conf 0.65, entry 23846/SL 22354/target 24882). Longest winning streak, bullish MACD, 50-day SMA reclamation at 23846, RSI 53.89. ENTRY: Bull Put Spread 24050/24000, expiry 2026-07-02 (5d), credit Rs22.57, max loss Rs27.43, 3 lot. Risk: max loss Rs27.43 if NIFTY breaches short strike 24050; regime RANGE supports playbook C.\n\nBANKNIFTY: BULLISH per TradingAgents (Overweight, conf 0.65, entry 57419/SL 57000/target 59580). Reclamation of 200 SMA at 57121, positive MACD, RSI 61.92, price above 10 EMA. VETO: Playbook C not allowed in regime TREND.",
+      "hansal_latency_ms": 31753,
+      "whatsapp_sent": true,
+      "latency_ms": 267071
+    },
+    {
+      "slot": "11:30",
+      "window": "11:30-14:00",
+      "label": "midday",
+      "generated_at": "2026-06-30T11:36:18+05:30",
+      "ok": true,
+      "indices": {
+        "NIFTY": {
+          "ok": true,
+          "symbol": "NIFTY",
+          "yahoo": "^NSEI",
+          "direction": "BULLISH",
+          "rating": "Overweight",
+          "confidence": 0.65,
+          "entry": null,
+          "stop_loss": null,
+          "target": null,
+          "timeframe": null,
+          "factors": [],
+          "regime_hint": "# Technical Analysis Report: ^NSEI (NIFTY 50)\n**Date of Analysis:** 2026-06-30  \n**Latest Trading Date:** 2026-06-29\n\n## Executive Summary\nThe ^NSEI is currently exhibiting a **complex transition** from a long-term bearish phase to a short-term bullish recovery. While the index remains significantly below its long-term trend benchmark (200 SMA), it has successfully established a short-term...",
+          "r_r": null,
+          "latency_ms": 182188,
+          "model": "gemma4:31b-cloud"
+        },
+        "BANKNIFTY": {
+          "ok": true,
+          "symbol": "BANKNIFTY",
+          "yahoo": "^NSEBANK",
+          "direction": "BULLISH",
+          "rating": "Overweight",
+          "confidence": 0.65,
+          "entry": 57419,
+          "stop_loss": 53350,
+          "target": 59580,
+          "timeframe": "medium (6-8 weeks)",
+          "factors": [
+            "Price sustained above 200-day SMA (57,121)",
+            "RSI (61.92) suggests upside room",
+            "High ATR (790.53) increasing volatility risk",
+            "Slowing MACD histogram signaling potential momentum loss",
+            "Sensitivity to RBI policy and FII flows"
+          ],
+          "regime_hint": "# Technical Analysis Report: ^NSEBANK (NIFTY BANK)\n**Analysis Date:** June 30, 2026\n**Latest Trading Date:** June 29, 2026\n\n## Executive Summary\nThe ^NSEBANK index is currently exhibiting a **strong bullish structure on the medium-to-short term**, though it is facing immediate resistance and a slight cooling-off period from recent highs. The price is trading above its 50-day and 200-day Simple...",
+          "r_r": 0.53,
+          "latency_ms": 194270,
+          "model": "gemma4:31b-cloud"
+        }
+      },
+      "strikes": {
+        "NIFTY": {
+          "thesis": {
+            "ok": true,
+            "symbol": "NIFTY",
+            "yahoo": "^NSEI",
+            "direction": "BULLISH",
+            "rating": "Overweight",
+            "confidence": 0.65,
+            "entry": null,
+            "stop_loss": null,
+            "target": null,
+            "timeframe": null,
+            "factors": [],
+            "regime_hint": "# Technical Analysis Report: ^NSEI (NIFTY 50)\n**Date of Analysis:** 2026-06-30  \n**Latest Trading Date:** 2026-06-29\n\n## Executive Summary\nThe ^NSEI is currently exhibiting a **complex transition** from a long-term bearish phase to a short-term bullish recovery. While the index remains significantly below its long-term trend benchmark (200 SMA), it has successfully established a short-term...",
+            "r_r": null,
+            "latency_ms": 182188,
+            "model": "gemma4:31b-cloud"
+          },
+          "strikes": {
+            "underlying": "NIFTY",
+            "spreadType": "BULL_PUT",
+            "shortStrike": 23900,
+            "longStrike": 23850,
+            "netCredit": 22.14,
+            "maxLoss": 27.86,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "reason": "Credit spread BULL_PUT NIFTY 23900/23850 | VIX 14.0 | σ 16.4% | 3 lot | credit ₹22.14 | max loss ₹6269",
+            "confidence": 0.7666666666666666,
+            "signal_type": "CREDIT_SPREAD"
+          },
+          "signal": {
+            "action": "ENTRY",
+            "type": "PUT",
+            "underlying": "NIFTY",
+            "strike": 23900,
+            "shortStrike": 23900,
+            "longStrike": 23850,
+            "spreadType": "BULL_PUT",
+            "netCredit": 22.14,
+            "maxLoss": 27.86,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "signal_type": "CREDIT_SPREAD",
+            "reason": "Credit spread BULL_PUT NIFTY 23900/23850 | VIX 14.0 | σ 16.4% | 3 lot | credit ₹22.14 | max loss ₹6269",
+            "confidence": 0.7666666666666666,
+            "stopLossPct": 0.3,
+            "targetPct": 0.5
+          },
+          "gate": {
+            "decision": "ENTRY",
+            "reason": "Approved by regime gate",
+            "regime": "RANGE",
+            "playbook": "C",
+            "gatedSignal": {
+              "action": "ENTRY",
+              "type": "PUT",
+              "underlying": "NIFTY",
+              "strike": 23900,
+              "shortStrike": 23900,
+              "longStrike": 23850,
+              "spreadType": "BULL_PUT",
+              "netCredit": 22.14,
+              "maxLoss": 27.86,
+              "lotCount": 3,
+              "expiryDate": "2026-07-02",
+              "dte": 5,
+              "signal_type": "CREDIT_SPREAD",
+              "reason": "Credit spread BULL_PUT NIFTY 23900/23850 | VIX 14.0 | σ 16.4% | 3 lot | credit ₹22.14 | max loss ₹6269",
+              "confidence": 0.7666666666666666,
+              "stopLossPct": 0.3,
+              "targetPct": 0.5,
+              "regime": "RANGE",
+              "playbook": "C",
+              "playbookApproved": true,
+              "indicators": {
+                "adx": 13.43,
+                "rsi": 53.3,
+                "vix": 14,
+                "priceVs200ma": -1
+              }
+            }
+          },
+          "indicators": {
+            "adx": 13.43,
+            "rsi": 53.3,
+            "priceVs200ma": -1,
+            "vix": 14
+          }
+        },
+        "BANKNIFTY": {
+          "thesis": {
+            "ok": true,
+            "symbol": "BANKNIFTY",
+            "yahoo": "^NSEBANK",
+            "direction": "BULLISH",
+            "rating": "Overweight",
+            "confidence": 0.65,
+            "entry": 57419,
+            "stop_loss": 53350,
+            "target": 59580,
+            "timeframe": "medium (6-8 weeks)",
+            "factors": [
+              "Price sustained above 200-day SMA (57,121)",
+              "RSI (61.92) suggests upside room",
+              "High ATR (790.53) increasing volatility risk",
+              "Slowing MACD histogram signaling potential momentum loss",
+              "Sensitivity to RBI policy and FII flows"
+            ],
+            "regime_hint": "# Technical Analysis Report: ^NSEBANK (NIFTY BANK)\n**Analysis Date:** June 30, 2026\n**Latest Trading Date:** June 29, 2026\n\n## Executive Summary\nThe ^NSEBANK index is currently exhibiting a **strong bullish structure on the medium-to-short term**, though it is facing immediate resistance and a slight cooling-off period from recent highs. The price is trading above its 50-day and 200-day Simple...",
+            "r_r": 0.53,
+            "latency_ms": 194270,
+            "model": "gemma4:31b-cloud"
+          },
+          "strikes": {
+            "underlying": "BANKNIFTY",
+            "spreadType": "BULL_PUT",
+            "shortStrike": 57600,
+            "longStrike": 57500,
+            "netCredit": 43.88,
+            "maxLoss": 56.12,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "reason": "Credit spread BULL_PUT BANKNIFTY 57600/57500 | VIX 14.0 | σ 22.5% | 3 lot | credit ₹43.88 | max loss ₹5051",
+            "confidence": 0.7666666666666666,
+            "signal_type": "CREDIT_SPREAD"
+          },
+          "signal": {
+            "action": "ENTRY",
+            "type": "PUT",
+            "underlying": "BANKNIFTY",
+            "strike": 57600,
+            "shortStrike": 57600,
+            "longStrike": 57500,
+            "spreadType": "BULL_PUT",
+            "netCredit": 43.88,
+            "maxLoss": 56.12,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "signal_type": "CREDIT_SPREAD",
+            "reason": "Credit spread BULL_PUT BANKNIFTY 57600/57500 | VIX 14.0 | σ 22.5% | 3 lot | credit ₹43.88 | max loss ₹5051",
+            "confidence": 0.7666666666666666,
+            "stopLossPct": 0.3,
+            "targetPct": 0.5
+          },
+          "gate": {
+            "decision": "VETO",
+            "reason": "Playbook C not allowed in regime TREND",
+            "regime": "TREND",
+            "playbook": "C"
+          },
+          "indicators": {
+            "adx": 21.12,
+            "rsi": 62.05,
+            "priceVs200ma": 1,
+            "vix": 14
+          }
+        }
+      },
+      "computed_ok": true,
+      "hansal_ok": true,
+      "hansal_report": "NIFTY: TradingAgents sees BULLISH direction (confidence 0.65) with regime hint of complex transition from long-term bearish trend. Gate decision: ENTRY under regime RANGE, playbook C. Computed spread: BULL_PUT 23900/23850, expiry 2026-07-02 (5d), credit Rs22.14, max loss Rs27.86, 3 lot. Risk: max loss Rs27.86; invalidating level is breach of short strike 23900. Regime read: RANGE (ADX 13.43 shows weak trend, RSI 53.3 neutral).\n\nBANKNIFTY: TradingAgents sees BULLISH direction (confidence 0.65) with factors: price above 200-day SMA, RSI suggesting upside room, high ATR increasing volatility risk, slowing MACD histogram signaling potential momentum loss. Gate decision: VETO - Playbook C not allowed in regime TREND. Veto reason as given.",
+      "hansal_latency_ms": 22199,
+      "whatsapp_sent": true,
+      "latency_ms": 376458
+    },
+    {
+      "slot": "14:00",
+      "window": "14:00-15:30",
+      "label": "closing",
+      "generated_at": "2026-06-30T14:07:13+05:30",
+      "ok": true,
+      "indices": {
+        "NIFTY": {
+          "ok": true,
+          "symbol": "NIFTY",
+          "yahoo": "^NSEI",
+          "direction": "BULLISH",
+          "rating": "Overweight",
+          "confidence": 0.65,
+          "entry": 24000,
+          "stop_loss": 23700,
+          "target": 24882,
+          "timeframe": "medium (6-8 weeks)",
+          "factors": [
+            "Powerful MACD surge and V-bottom recovery pattern",
+            "Trading above 10-day EMA and 50-day SMA support",
+            "Neutral RSI (53.89) providing runway for growth",
+            "Resistance at 200-day SMA (24,882) as primary target",
+            "66% probability of inflation >= 4.5% creating valuation pressure",
+            "Easing geopolitical tensions via Doha talks providing supportive backdrop"
+          ],
+          "regime_hint": "# Technical Analysis Report: ^NSEI (NIFTY 50)\n**Analysis Date:** 2026-06-30  \n**Latest Trading Date:** 2026-06-29\n\n## Executive Summary\nThe ^NSEI is currently exhibiting a complex structural profile. While the long-term trend remains bearish (price well below the 200 SMA), the short-to-medium term has shifted into a recovery phase. The index is currently trading above its 10-day EMA and 50-day...",
+          "r_r": 2.94,
+          "latency_ms": 247357,
+          "model": "gemma4:31b-cloud"
+        },
+        "BANKNIFTY": {
+          "ok": true,
+          "symbol": "BANKNIFTY",
+          "yahoo": "^NSEBANK",
+          "direction": "BEARISH",
+          "rating": "Underweight",
+          "confidence": 0.65,
+          "entry": 57727,
+          "stop_loss": 57100,
+          "target": 55503,
+          "timeframe": "short (3-4 weeks)",
+          "factors": [
+            "Fading momentum via MACD histogram drop",
+            "Precarious proximity to 200-day SMA (57,121)",
+            "High ATR (790.53) increasing volatility risk",
+            "Inflation probability > 4.5% weighing on NIMs",
+            "Sensitivity to FII outflows amid US Fed uncertainty"
+          ],
+          "regime_hint": "# Technical Analysis Report: ^NSEBANK (NIFTY BANK)\n**Analysis Date:** 2026-06-30  \n**Market Context:** Medium-term bullish trend with short-term consolidation and volatility.\n\n## Executive Summary\nThe ^NSEBANK is currently exhibiting a strong medium-term bullish structure, characterized by a significant rally from the 53,000-54,000 range in early June to peaks above 58,000 in late June. While the...",
+          "r_r": 3.55,
+          "latency_ms": 184938,
+          "model": "gemma4:31b-cloud"
+        }
+      },
+      "strikes": {
+        "NIFTY": {
+          "thesis": {
+            "ok": true,
+            "symbol": "NIFTY",
+            "yahoo": "^NSEI",
+            "direction": "BULLISH",
+            "rating": "Overweight",
+            "confidence": 0.65,
+            "entry": 24000,
+            "stop_loss": 23700,
+            "target": 24882,
+            "timeframe": "medium (6-8 weeks)",
+            "factors": [
+              "Powerful MACD surge and V-bottom recovery pattern",
+              "Trading above 10-day EMA and 50-day SMA support",
+              "Neutral RSI (53.89) providing runway for growth",
+              "Resistance at 200-day SMA (24,882) as primary target",
+              "66% probability of inflation >= 4.5% creating valuation pressure",
+              "Easing geopolitical tensions via Doha talks providing supportive backdrop"
+            ],
+            "regime_hint": "# Technical Analysis Report: ^NSEI (NIFTY 50)\n**Analysis Date:** 2026-06-30  \n**Latest Trading Date:** 2026-06-29\n\n## Executive Summary\nThe ^NSEI is currently exhibiting a complex structural profile. While the long-term trend remains bearish (price well below the 200 SMA), the short-to-medium term has shifted into a recovery phase. The index is currently trading above its 10-day EMA and 50-day...",
+            "r_r": 2.94,
+            "latency_ms": 247357,
+            "model": "gemma4:31b-cloud"
+          },
+          "strikes": {
+            "underlying": "NIFTY",
+            "spreadType": "BULL_PUT",
+            "shortStrike": 23850,
+            "longStrike": 23800,
+            "netCredit": 21.82,
+            "maxLoss": 28.18,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "reason": "Credit spread BULL_PUT NIFTY 23850/23800 | VIX 14.0 | σ 16.5% | 3 lot | credit ₹21.82 | max loss ₹6341",
+            "confidence": 0.7666666666666666,
+            "signal_type": "CREDIT_SPREAD"
+          },
+          "signal": {
+            "action": "ENTRY",
+            "type": "PUT",
+            "underlying": "NIFTY",
+            "strike": 23850,
+            "shortStrike": 23850,
+            "longStrike": 23800,
+            "spreadType": "BULL_PUT",
+            "netCredit": 21.82,
+            "maxLoss": 28.18,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "signal_type": "CREDIT_SPREAD",
+            "reason": "Credit spread BULL_PUT NIFTY 23850/23800 | VIX 14.0 | σ 16.5% | 3 lot | credit ₹21.82 | max loss ₹6341",
+            "confidence": 0.7666666666666666,
+            "stopLossPct": 0.3,
+            "targetPct": 0.5
+          },
+          "gate": {
+            "decision": "ENTRY",
+            "reason": "Approved by regime gate",
+            "regime": "RANGE",
+            "playbook": "C",
+            "gatedSignal": {
+              "action": "ENTRY",
+              "type": "PUT",
+              "underlying": "NIFTY",
+              "strike": 23850,
+              "shortStrike": 23850,
+              "longStrike": 23800,
+              "spreadType": "BULL_PUT",
+              "netCredit": 21.82,
+              "maxLoss": 28.18,
+              "lotCount": 3,
+              "expiryDate": "2026-07-02",
+              "dte": 5,
+              "signal_type": "CREDIT_SPREAD",
+              "reason": "Credit spread BULL_PUT NIFTY 23850/23800 | VIX 14.0 | σ 16.5% | 3 lot | credit ₹21.82 | max loss ₹6341",
+              "confidence": 0.7666666666666666,
+              "stopLossPct": 0.3,
+              "targetPct": 0.5,
+              "regime": "RANGE",
+              "playbook": "C",
+              "playbookApproved": true,
+              "indicators": {
+                "adx": 13.43,
+                "rsi": 52.29,
+                "vix": 14,
+                "priceVs200ma": -1
+              }
+            }
+          },
+          "indicators": {
+            "adx": 13.43,
+            "rsi": 52.29,
+            "priceVs200ma": -1,
+            "vix": 14
+          }
+        },
+        "BANKNIFTY": {
+          "thesis": {
+            "ok": true,
+            "symbol": "BANKNIFTY",
+            "yahoo": "^NSEBANK",
+            "direction": "BEARISH",
+            "rating": "Underweight",
+            "confidence": 0.65,
+            "entry": 57727,
+            "stop_loss": 57100,
+            "target": 55503,
+            "timeframe": "short (3-4 weeks)",
+            "factors": [
+              "Fading momentum via MACD histogram drop",
+              "Precarious proximity to 200-day SMA (57,121)",
+              "High ATR (790.53) increasing volatility risk",
+              "Inflation probability > 4.5% weighing on NIMs",
+              "Sensitivity to FII outflows amid US Fed uncertainty"
+            ],
+            "regime_hint": "# Technical Analysis Report: ^NSEBANK (NIFTY BANK)\n**Analysis Date:** 2026-06-30  \n**Market Context:** Medium-term bullish trend with short-term consolidation and volatility.\n\n## Executive Summary\nThe ^NSEBANK is currently exhibiting a strong medium-term bullish structure, characterized by a significant rally from the 53,000-54,000 range in early June to peaks above 58,000 in late June. While the...",
+            "r_r": 3.55,
+            "latency_ms": 184938,
+            "model": "gemma4:31b-cloud"
+          },
+          "strikes": {
+            "underlying": "BANKNIFTY",
+            "spreadType": "BEAR_CALL",
+            "shortStrike": 57700,
+            "longStrike": 57800,
+            "netCredit": 43.43,
+            "maxLoss": 56.57,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "reason": "Credit spread BEAR_CALL BANKNIFTY 57700/57800 | VIX 14.0 | σ 22.8% | 3 lot | credit ₹43.43 | max loss ₹5092",
+            "confidence": 0.7666666666666666,
+            "signal_type": "CREDIT_SPREAD"
+          },
+          "signal": {
+            "action": "ENTRY",
+            "type": "CALL",
+            "underlying": "BANKNIFTY",
+            "strike": 57700,
+            "shortStrike": 57700,
+            "longStrike": 57800,
+            "spreadType": "BEAR_CALL",
+            "netCredit": 43.43,
+            "maxLoss": 56.57,
+            "lotCount": 3,
+            "expiryDate": "2026-07-02",
+            "dte": 5,
+            "signal_type": "CREDIT_SPREAD",
+            "reason": "Credit spread BEAR_CALL BANKNIFTY 57700/57800 | VIX 14.0 | σ 22.8% | 3 lot | credit ₹43.43 | max loss ₹5092",
+            "confidence": 0.7666666666666666,
+            "stopLossPct": 0.3,
+            "targetPct": 0.5
+          },
+          "gate": {
+            "decision": "VETO",
+            "reason": "Playbook C not allowed in regime TREND",
+            "regime": "TREND",
+            "playbook": "C"
+          },
+          "indicators": {
+            "adx": 20.92,
+            "rsi": 59.47,
+            "priceVs200ma": 1,
+            "vix": 14
+          }
+        }
+      },
+      "computed_ok": true,
+      "hansal_ok": true,
+      "hansal_report": "NIFTY: TradingAgents is BULLISH with a medium-term target of 24,882, citing a MACD V-bottom, support above 10-day/50-day averages, and neutral RSI allowing upside. Signal gate is ENTRY under RANGE regime with playbook C: a BULL_PUT credit spread short 23850/long 23800 expiring 2026-07-02 for a credit of Rs21.82 (max loss Rs28.18) at 3 lots. Risk: max loss incurred if NIFTY breaches 23850 short strike; regime reads as RANGE (low ADX 13.43, RSI 52.29, VIX 14).\n\nBANKNIFTY: TradingAgents is BEARISH with a short-term target of 55,503, noting fading MACD momentum, proximity to 200-day SMA resistance, high ATR volatility risk, and inflation pressure on bank margins. Signal gate is VETO due to regime TREND conflicting with playbook C rules. No spread is reported.",
+      "hansal_latency_ms": 23165,
+      "whatsapp_sent": true,
+      "latency_ms": 432310
+    }
+  ],
+  "updated_at": "2026-06-30T14:07:56+05:30",
+  "model": "gemma4:31b-cloud",
+  "whatsapp_to": "+918180941413"
+}

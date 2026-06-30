@@ -44,3 +44,11 @@ GITHUB-SETUP.md
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# runtime logs & backups — never commit (Claude 2026-07-01)
+*.log
+*.err.log
+*.bak
+data/advisory/tauric/logs/
+data/invexy/logs/
+data/realized-pnl.json.pre-*.bak

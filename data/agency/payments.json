@@ -1,0 +1,103 @@
+[
+  {
+    "id": "pay-001",
+    "clientId": "client-001",
+    "clientName": "Spice Route Restaurant",
+    "serviceCode": "T2",
+    "agreedAmount": 6500,
+    "paidAmount": 6500,
+    "status": "paid",
+    "dueDate": "2026-06-20",
+    "paidDate": "2026-06-18",
+    "method": "UPI",
+    "invoiceNo": "INV-2026-014"
+  },
+  {
+    "id": "pay-002",
+    "clientId": "client-001",
+    "clientName": "Spice Route Restaurant",
+    "serviceCode": "GBP",
+    "agreedAmount": 2500,
+    "paidAmount": 2500,
+    "status": "paid",
+    "dueDate": "2026-06-25",
+    "paidDate": "2026-06-22",
+    "method": "UPI",
+    "invoiceNo": "INV-2026-015"
+  },
+  {
+    "id": "pay-003",
+    "clientId": "client-002",
+    "clientName": "Smile Dental Studio",
+    "serviceCode": "T3",
+    "agreedAmount": 14500,
+    "paidAmount": 8000,
+    "status": "partial",
+    "dueDate": "2026-06-30",
+    "method": "Bank transfer",
+    "invoiceNo": "INV-2026-009"
+  },
+  {
+    "id": "pay-004",
+    "clientId": "client-002",
+    "clientName": "Smile Dental Studio",
+    "serviceCode": "CARE",
+    "agreedAmount": 1500,
+    "paidAmount": 0,
+    "status": "invoiced",
+    "dueDate": "2026-07-05",
+    "invoiceNo": "INV-2026-010"
+  },
+  {
+    "id": "pay-005",
+    "clientId": "client-003",
+    "clientName": "Peak Performance Gym",
+    "serviceCode": "T1",
+    "agreedAmount": 2500,
+    "paidAmount": 2500,
+    "status": "paid",
+    "dueDate": "2026-06-18",
+    "paidDate": "2026-06-16",
+    "method": "UPI",
+    "invoiceNo": "INV-2026-016"
+  },
+  {
+    "id": "pay-006",
+    "clientId": "client-004",
+    "clientName": "UrbanNest Properties",
+    "serviceCode": "T3",
+    "agreedAmount": 14500,
+    "paidAmount": 14500,
+    "status": "paid",
+    "dueDate": "2026-05-10",
+    "paidDate": "2026-05-08",
+    "method": "Bank transfer",
+    "invoiceNo": "INV-2026-003"
+  },
+  {
+    "id": "pay-007",
+    "clientId": "client-004",
+    "clientName": "UrbanNest Properties",
+    "serviceCode": "CARE",
+    "agreedAmount": 1500,
+    "paidAmount": 1500,
+    "status": "paid",
+    "dueDate": "2026-06-10",
+    "paidDate": "2026-06-08",
+    "method": "UPI",
+    "invoiceNo": "INV-2026-008"
+  },
+  {
+    "id": "pay-008",
+    "clientId": "client-005",
+    "clientName": "MathMinds Tutorials",
+    "serviceCode": "T2",
+    "agreedAmount": 6500,
+    "paidAmount": 4000,
+    "status": "overdue",
+    "dueDate": "2026-03-20",
+    "paidDate": "2026-03-15",
+    "method": "Cash",
+    "invoiceNo": "INV-2026-001"
+  }
+]

@@ -45,13 +45,13 @@ export function TopNav() {
         <button
           type="button"
           aria-label="Notifications"
-          className="relative flex size-7 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+          className="relative flex size-7 items-center justify-center rounded-md text-muted-foreground transition-colors motion-reduce:transition-none hover:bg-secondary hover:text-foreground"
         >
           <Bell className="size-4" aria-hidden="true" />
           <span className="absolute right-1.5 top-1.5 size-1.5 rounded-full bg-warning" />
         </button>
 
-        <div className="flex items-center gap-2 rounded-md py-0.5 pl-1 pr-2 transition-colors hover:bg-secondary">
+        <div className="flex items-center gap-2 rounded-md py-0.5 pl-1 pr-2 transition-colors motion-reduce:transition-none hover:bg-secondary">
           <Avatar className="size-7 rounded-md">
             <AvatarFallback className="rounded-md bg-primary/15 font-mono text-[10px] font-semibold text-primary">
               JD

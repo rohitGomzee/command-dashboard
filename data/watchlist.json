@@ -1,0 +1,62 @@
+{
+  "indian": [
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries",
+      "addedAt": "2026-06-19T00:00:00.000Z"
+    },
+    {
+      "symbol": "TCS",
+      "name": "TCS",
+      "addedAt": "2026-06-19T00:00:00.000Z"
+    },
+    {
+      "symbol": "INFY",
+      "name": "Infosys",
+      "addedAt": "2026-06-19T00:00:00.000Z"
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "name": "Adani Ports & SEZ",
+      "addedAt": "2026-06-25T03:27:01.233Z"
+    }
+  ],
+  "us": [
+    {
+      "addedAt": "2026-06-24T13:00:00.000Z",
+      "name": "Invesco QQQ Trust (NASDAQ-100)",
+      "symbol": "QQQ",
+      "exchange": "NASDAQ"
+    },
+    {
+      "addedAt": "2026-06-24T13:00:00.000Z",
+      "name": "NVIDIA Corp.",
+      "symbol": "NVDA",
+      "exchange": "NASDAQ"
+    },
+    {
+      "addedAt": "2026-06-24T13:00:00.000Z",
+      "name": "Apple Inc.",
+      "symbol": "AAPL",
+      "exchange": "NASDAQ"
+    },
+    {
+      "addedAt": "2026-06-24T13:00:00.000Z",
+      "name": "Exxon Mobil Corp.",
+      "symbol": "XOM",
+      "exchange": "NYSE"
+    },
+    {
+      "addedAt": "2026-06-24T13:00:00.000Z",
+      "name": "iShares MSCI Taiwan ETF",
+      "symbol": "EWT",
+      "exchange": "NYSE"
+    },
+    {
+      "addedAt": "2026-06-24T13:00:00.000Z",
+      "name": "Xometry, Inc.",
+      "symbol": "XMTR",
+      "exchange": "NASDAQ"
+    }
+  ]
+}

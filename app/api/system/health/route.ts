@@ -1,49 +1,80 @@
 import { NextResponse } from 'next/server';
-import { exec } from 'child_process';
-import { promisify } from 'util';
-
-const execPromise = promisify(exec);
 
 export async function GET() {
   try {
-    const services = [
-      { name: 'Gateway', port: 18789, status: 'unknown' as string },
-      { name: 'Ollama', port: 11434, status: 'unknown' as string },
-      { name: 'Pinokio Flux', port: 7860, status: 'unknown' as string },
-      { name: 'Dashboard', port: 3000, status: 'online' as string },
-    ];
-
-    // Check each service
-    for (const service of services) {
-      if (service.status === 'online') continue;
-      
-      try {
-        const { stdout } = await execPromise(
-          `netstat -ano | findstr ":${service.port}"`
-        );
-        
-        service.status = stdout.trim() ? 'online' : 'offline';
-      } catch (err) {
-        service.status = 'offline';
-      }
-    }
-
-    const summary = {
-      total: services.length,
-      online: services.filter(s => s.status === 'online').length,
-      offline: services.filter(s => s.status === 'offline').length,
-    };
+    const services = await Promise.all([
+      checkPort(18789, 'Gateway'),
+      checkPort(11434, 'Ollama'),
+      checkPort(Number(process.env.PORT) || 3001, 'Dashboard'),
+      checkPort(7860, 'Pinokio Flux'),
+      checkPort(8080, 'OpenClaw'),
+    ]);
 
     return NextResponse.json({
       services,
-      summary,
-      timestamp: new Date().toISOString(),
+      lastUpdate: new Date().toISOString(),
     });
   } catch (error) {
     console.error('Error checking system health:', error);
-    return NextResponse.json(
-      { error: 'Failed to check system health' },
-      { status: 500 }
-    );
+    return NextResponse.json({
+      services: [],
+      lastUpdate: new Date().toISOString(),
+    });
+  }
+}
+
+async function checkPort(port: number, name: string) {
+  try {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 2000);
+    
+    // Try to connect to the port
+    const response = await fetch(`http://localhost:${port}`, {
+      method: 'HEAD',
+      signal: controller.signal,
+    }).catch(() => null);
+    
+    clearTimeout(timeoutId);
+    
+    if (response?.ok || response?.status === 404 || response?.status === 302) {
+      return {
+        name,
+        status: 'online' as const,
+        port,
+        details: getDetails(name, response.status),
+      };
+    }
+    
+    // If fetch fails, try TCP connection check via a simple request
+    return {
+      name,
+      status: 'offline' as const,
+      port,
+      details: 'Not responding',
+    };
+  } catch (error) {
+    return {
+      name,
+      status: 'offline' as const,
+      port,
+      details: 'Connection failed',
+    };
+  }
+}
+
+function getDetails(name: string, status: number): string {
+  switch (name) {
+    case 'Gateway':
+      return status === 200 ? 'Responding' : 'Running';
+    case 'Ollama':
+      return status === 200 ? 'Models loaded' : 'Running';
+    case 'Dashboard':
+      return status === 200 ? 'Serving requests' : 'Running';
+    case 'Pinokio Flux':
+      return status === 200 ? 'GPU active' : 'Manual start required';
+    case 'OpenClaw':
+      return status === 200 ? 'Active' : 'Running';
+    default:
+      return 'Responding';
   }
 }

@@ -1,0 +1,44 @@
+[
+  {
+    "code": "T1",
+    "name": "Digital Card + Logo",
+    "category": "Branding",
+    "defaultPrice": 2500,
+    "deliveryWeeks": 1
+  },
+  {
+    "code": "T2",
+    "name": "3-page Website + Card + Logo",
+    "category": "Website",
+    "defaultPrice": 6500,
+    "deliveryWeeks": 2
+  },
+  {
+    "code": "T3",
+    "name": "Website + Lead Dashboard + Branding",
+    "category": "Full Stack",
+    "defaultPrice": 14500,
+    "deliveryWeeks": 4
+  },
+  {
+    "code": "CARE",
+    "name": "Monthly Care Plan (hosting + edits)",
+    "category": "Retainer",
+    "defaultPrice": 1500,
+    "deliveryWeeks": 0
+  },
+  {
+    "code": "GBP",
+    "name": "Google Business Profile Setup + SEO",
+    "category": "Marketing",
+    "defaultPrice": 2500,
+    "deliveryWeeks": 1
+  },
+  {
+    "code": "WSHOP",
+    "name": "Digital Presence Workshop (2hr)",
+    "category": "Consulting",
+    "defaultPrice": 999,
+    "deliveryWeeks": 0
+  }
+]

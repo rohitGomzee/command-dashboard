@@ -22,7 +22,7 @@ export function TopNav() {
         {/* Logo Section - Left */}
         <div className="flex items-center gap-3 w-[200px]">
           <Link href="/" className="flex items-center gap-2.5 group">
-            <div className="w-7 h-7 rounded-sm bg-[#387ed1] flex items-center justify-center transition-transform group-hover:scale-105">
+            <div className="w-7 h-7 rounded-sm bg-[#387ed1] flex items-center justify-center transition-transform motion-reduce:transition-none group-hover:scale-105">
               <span className="text-white font-semibold text-xs">◉</span>
             </div>
             <div className="leading-tight">

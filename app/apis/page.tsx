@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import { Server, Activity, CheckCircle, AlertCircle, Clock, Zap, Shield, TrendingUp } from 'lucide-react'
 import { Card } from '@/components/ui/Card'
 import { Badge } from '@/components/ui/badge'
@@ -13,6 +13,8 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table'
+import { useModal } from '@/components/modal-provider'
+import { HomeButton } from '@/components/home-button'
 import { cn } from '@/lib/utils'
 
 interface Api {
@@ -26,6 +28,7 @@ interface Api {
   lastCall: string
   callsToday: number
   avgResponseTime: number
+  note?: string
 }
 
 const apis: Api[] = [
@@ -165,7 +168,7 @@ const apis: Api[] = [
 ]
 
 export default function ApiServicesPage() {
-  const [selectedApi, setSelectedApi] = useState<string | null>(null)
+  const modal = useModal()
 
   const getStatusColor = (status: Api['status']) => {
     switch (status) {
@@ -191,6 +194,7 @@ export default function ApiServicesPage() {
       <header className="border-b border-border bg-card px-4 py-3 lg:px-6">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
+            <HomeButton />
             <Server className="h-6 w-6 text-primary" />
             <div>
               <h1 className="font-mono text-lg font-semibold tracking-tight text-foreground">API Services</h1>
@@ -203,7 +207,7 @@ export default function ApiServicesPage() {
         </div>
       </header>
 
-      <main className="flex-1 overflow-auto p-4 lg:p-6">
+      <main id="main-content" className="flex-1 overflow-auto p-4 lg:p-6">
         <div className="mx-auto max-w-[1800px] space-y-4">
           
           {/* Summary Cards */}
@@ -314,19 +318,28 @@ export default function ApiServicesPage() {
                 </TableHeader>
                 <TableBody>
                   {apis.map((api) => (
-                    <TableRow 
-                      key={api.id} 
-                      className={cn(
-                        "cursor-pointer border-border",
-                        selectedApi === api.id && "bg-primary/5"
-                      )}
-                      onClick={() => setSelectedApi(api.id)}
+                    <TableRow
+                      key={api.id}
+                      className="cursor-pointer border-border transition-colors motion-reduce:transition-none hover:bg-muted/30"
+                      onClick={() =>
+                        modal.show({
+                          kind: "service",
+                          data: {
+                            name: api.name,
+                            status: api.status,
+                            port: undefined,
+                            latencyMs: api.avgResponseTime || undefined,
+                            lastChecked: api.lastCall,
+                            details: `${api.purpose}\n\nUsed by: ${api.usedBy.join(", ")}\nKey location: ${api.keyLocation}\nRate limit: ${api.rateLimit}\nCalls today: ${api.callsToday.toLocaleString()}${api.note ? "\n\nNote: " + api.note : ""}`,
+                          },
+                        })
+                      }
                     >
                       <TableCell className="font-mono text-sm font-medium text-foreground">
                         <div className="flex items-center gap-2">
                           <div className={cn(
                             "h-2 w-2 rounded-full",
-                            api.status === 'active' ? 'bg-positive animate-pulse' :
+                            api.status === 'active' ? 'bg-positive animate-pulse motion-reduce:animate-none' :
                             api.status === 'configured' ? 'bg-primary' :
                             api.status === 'warning' ? 'bg-warning' : 'bg-muted-foreground'
                           )} />
@@ -370,72 +383,7 @@ export default function ApiServicesPage() {
             </Card>
           </section>
 
-          {/* Selected API Detail Panel */}
-          {selectedApi && (
-            <section>
-              <Card className="rounded-lg border-border bg-card">
-                <div className="border-b border-border px-4 py-3">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-3">
-                      <Server className="h-5 w-5 text-primary" />
-                      <div>
-                        <h3 className="font-mono text-sm font-semibold text-foreground">
-                          {apis.find(a => a.id === selectedApi)?.name}
-                        </h3>
-                        <p className="text-xs text-muted-foreground">
-                          {apis.find(a => a.id === selectedApi)?.purpose}
-                        </p>
-                      </div>
-                    </div>
-                    <Badge variant="outline" className={cn(
-                      "h-6 text-xs",
-                      getStatusColor(apis.find(a => a.id === selectedApi)?.status || 'pending')
-                    )}>
-                      {apis.find(a => a.id === selectedApi)?.status.toUpperCase()}
-                    </Badge>
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-2 gap-4 p-4 md:grid-cols-3 lg:grid-cols-6">
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Key Location</p>
-                    <p className="mt-1 font-mono text-xs text-foreground">{apis.find(a => a.id === selectedApi)?.keyLocation}</p>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Rate Limit</p>
-                    <p className="mt-1 font-mono text-xs text-foreground">{apis.find(a => a.id === selectedApi)?.rateLimit}</p>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Last Call</p>
-                    <p className="mt-1 font-mono text-xs text-foreground">{apis.find(a => a.id === selectedApi)?.lastCall}</p>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Calls Today</p>
-                    <p className="mt-1 font-mono text-xs text-foreground">
-                      {apis.find(a => a.id === selectedApi)?.callsToday.toLocaleString() || '0'}
-                    </p>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Avg Response</p>
-                    <p className={cn(
-                      "mt-1 font-mono text-xs",
-                      (apis.find(a => a.id === selectedApi)?.avgResponseTime || 0) < 200 ? "text-positive" :
-                      (apis.find(a => a.id === selectedApi)?.avgResponseTime || 0) < 500 ? "text-warning" :
-                      "text-negative"
-                    )}>
-                      {apis.find(a => a.id === selectedApi)?.avgResponseTime || 0}ms
-                    </p>
-                  </div>
-                  <div>
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">Used By</p>
-                    <p className="mt-1 text-xs text-foreground">
-                      {apis.find(a => a.id === selectedApi)?.usedBy.join(', ')}
-                    </p>
-                  </div>
-                </div>
-              </Card>
-            </section>
-          )}
+          {/* API row clicks now open a modal — see useModal() above. */}
 
         </div>
       </main>

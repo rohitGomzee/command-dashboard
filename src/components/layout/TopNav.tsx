@@ -24,7 +24,7 @@ export function TopNav() {
       {/* Center: Search (Cmd+K trigger) */}
       <div className="flex-1 max-w-md mx-8">
         <div className="relative group">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--text-muted)] group-focus-within:text-[var(--accent-primary)] transition-colors" />
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--text-muted)] group-focus-within:text-[var(--accent-primary)] transition-colors motion-reduce:transition-none" />
           <input
             type="text"
             placeholder="Search... (⌘K)"
@@ -56,18 +56,18 @@ export function TopNav() {
         </div>
         
         {/* Notifications */}
-        <button className="relative p-2 rounded-lg hover:bg-[var(--bg-elevated)] text-[var(--text-muted)] hover:text-white transition-colors">
+        <button className="relative p-2 rounded-lg hover:bg-[var(--bg-elevated)] text-[var(--text-muted)] hover:text-white transition-colors motion-reduce:transition-none">
           <Bell className="w-4 h-4" />
           <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-[var(--accent-danger)] rounded-full border-2 border-[var(--bg-surface)]" />
         </button>
 
         {/* Quick Deploy */}
-        <button className="p-2 rounded-lg hover:bg-[var(--bg-elevated)] text-[var(--text-muted)] hover:text-white transition-colors">
+        <button className="p-2 rounded-lg hover:bg-[var(--bg-elevated)] text-[var(--text-muted)] hover:text-white transition-colors motion-reduce:transition-none">
           <Zap className="w-4 h-4" />
         </button>
 
         {/* Settings */}
-        <button className="p-2 rounded-lg hover:bg-[var(--bg-elevated)] text-[var(--text-muted)] hover:text-white transition-colors">
+        <button className="p-2 rounded-lg hover:bg-[var(--bg-elevated)] text-[var(--text-muted)] hover:text-white transition-colors motion-reduce:transition-none">
           <Settings className="w-4 h-4" />
         </button>
       </div>
