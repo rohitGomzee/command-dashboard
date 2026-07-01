@@ -52,3 +52,8 @@ next-env.d.ts
 data/advisory/tauric/logs/
 data/invexy/logs/
 data/realized-pnl.json.pre-*.bak
+
+# Dhan live-trading (P1d) — token + order audit are sensitive/runtime; never commit
+data/dhan/token.json
+data/dhan/token.json.tmp
+data/dhan/orders.json
