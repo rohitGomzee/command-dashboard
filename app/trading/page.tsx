@@ -39,6 +39,9 @@ const ChartModal = dynamic(
 // Ask Hansal — trading chatbot dock (right-rail, collapsible)
 import { TradingChatDock } from '@/components/trading/TradingChatDock'
 
+// Dhan live scaffold panel — mode, kill-switch, risk caps, orders-today, token
+import { DhanLivePanel } from '@/components/trading/DhanLivePanel'
+
 // Live API shapes
 interface LivePosition {
   id?: string
@@ -302,6 +305,11 @@ export default function TradingPage() {
             <NetPnLCard source="us-stocks" />
           </div>
         </div>
+
+          {/* Dhan live scaffold panel — mode / kill-switch / risk caps / orders-today / token */}
+          <div className="mb-4">
+            <DhanLivePanel />
+          </div>
 
 
           {/* Live Positions (REAL — from Delta + Dhan) */}
